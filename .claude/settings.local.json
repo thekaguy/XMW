@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:/Users/HSBHo/Desktop/Chat Histories/XMW Chat History - 3-9-26/\"*.html)",
+      "Bash(du -sh \"C:/Users/HSBHo/Desktop/Chat Histories/XMW Chat History - 3-9-26/\"*.html)",
+      "Bash(find \"C:/Users/HSBHo/Desktop/Chat Histories/Trash Talk Chat History - 3-9-26\" -maxdepth 1 -name \"*.html\" -exec wc -l {} +)",
+      "Bash(pip show beautifulsoup4)",
+      "Bash(pip show lxml)",
+      "Bash(pip show PyPDF2)",
+      "Bash(pip show pypdf)",
+      "Bash(pip install beautifulsoup4 lxml pypdf2)",
+      "Bash(python tools/parse_telegram.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python tools/extract_entities.py)",
+      "Bash(ls \"C:/Users/HSBHo/Desktop/Chat Histories/TrashTalk Chat Export - 3-11-26/\"messages*.html)",
+      "Bash(PYTHONIOENCODING=utf-8 python -c \":*)",
+      "Bash(PYTHONIOENCODING=utf-8 python tools/parse_telegram.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python tools/extract_pdfs.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python tools/report.py)",
+      "Bash(git lfs:*)"
+    ]
+  }
+}

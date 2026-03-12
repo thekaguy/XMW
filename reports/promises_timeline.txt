@@ -1,0 +1,1736 @@
+======================================================================
+PROMISES & COMMITMENTS TIMELINE
+Generated from Morphware Investigation Database
+======================================================================
+
+Total promises/commitments by team members: 521
+
+
+
+--- 2021-10 ---
+
+[2021-10-16 18:15:36] Kenso Trabing [will never DM first] (Founder & CEO):
+  In exchange for me sharing this information with you.  Deal?
+
+[2021-10-19 14:50:59] Kenso Trabing [will never DM first] (Founder & CEO):
+  Excellent.  We've got another blog post coming from our brilliant writer, who is also an ex-Googler, and wrapped up development on our alpha release, this morning.
+
+[2021-10-21 17:08:35] Kenso Trabing [will never DM first] (Founder & CEO):
+  Roadmap is pretty straightforward: 1. Validator nodes on laptop/desktop: meaning trained models are tested by a collection of third parties that are not the worker node 2. Validator nodes on phones/tablets: same as the above but the implication here is that you can earn crypto on your cell phone 3. Multiple-machine Morphware: meaning multiple machines work on one job in concert with one another 4.
+
+[2021-10-22 10:26:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  That’s a longer term milestone in our roadmap
+
+[2021-10-22 10:31:59] Kenso Trabing [will never DM first] (Founder & CEO):
+  We have the data we need, for the IDO, and the incredible engineering team is getting the alpha release in a releasable state, in the meantime
+
+[2021-10-30 09:36:31] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes, I submitted the following description to meetup to their organizer: In this meet-up, Kenso Trabing, the founder of Morphware ( morphware.org ), will take us through a high-level overview of machine learning, before honing in on how to use a popular deep learning library to generate original artwork that can be sold as an NFT.  No prior data science experience is a prerequisite for this talk. In addition to the practical application of a model to generative art and the NFT space, we will cov
+
+
+--- 2021-11 ---
+
+[2021-11-09 12:20:17] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will have information about how to participate on Starter, soon!
+
+[2021-11-10 09:32:37] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will always be cheaper than running a workload on AWS and always more profitable than mining ETH, or another alt.  This has profound implications:
+
+[2021-11-11 10:25:35] Kenso Trabing [will never DM first] (Founder & CEO):
+  Here are a few recent milestones passed, on the marketing front: - We had our third blog post syndicated by Towards Data Science (top-tier machine learning blog with 560,000 subscribers) - Also, just gave a two hour talk to the biggest Ethereum meetup in the world, last week.  We’ve actually just agreed to a series on how Morphware can help people create original NFTs - Lastly, Tellor has agreed to sponsor the first few months of our usage and do some co-marketing around their integration into o
+
+[2021-11-11 10:42:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  Here are a few recent milestones passed, on the marketing front: - We had our third blog post syndicated by Towards Data Science (top-tier machine learning blog with 560,000 subscribers ) - Also, just gave a two hour talk to the largest Ethereum meetup in the world , a week ago.  We’ve actually just agreed to a series on how Morphware can help people create original NFTs - Lastly, Tellor has agreed to sponsor the first few months of our usage and do some co-marketing around their integration int
+
+[2021-11-11 11:19:46] Kenso Trabing [will never DM first] (Founder & CEO):
+  Here are a few recent milestones passed, on the marketing front: - We had our third blog post syndicated by Towards Data Science (top-tier machine learning blog with 560,000 subscribers ) - Also, just gave a two hour talk to the largest Ethereum meetup in the world , a week ago.  We’ve actually just agreed to a series on how Morphware can help people create original NFTs - Lastly, Tellor has agreed to sponsor the first few months of our usage and do some co-marketing around their integration int
+
+[2021-11-11 11:39:46] Kenso Trabing [will never DM first] (Founder & CEO):
+  Here are a few recent milestones passed, on the marketing front: - We had our third blog post syndicated by Towards Data Science (top-tier machine learning blog with 560,000 subscribers ) - Also, just gave a two hour talk to the largest Ethereum meetup in the world , a week ago.  We’ve actually just agreed to a series on how Morphware can help people create original NFTs - Lastly, Tellor has agreed to sponsor the first few months of our usage and do some co-marketing around their integration int
+
+[2021-11-11 13:28:25] Kenso Trabing [will never DM first] (Founder & CEO):
+  Here are a few recent milestones passed, on the marketing front: - We had our third blog post syndicated by Towards Data Science (top-tier machine learning blog with 560,000 subscribers ) - Also, just gave a two hour talk to the largest Ethereum meetup in the world , a week ago.  We’ve actually just agreed to a series on how Morphware can help people create original NFTs - Lastly, Tellor has agreed to sponsor the first few months of our usage and do some co-marketing around their integration int
+
+[2021-11-11 19:59:48] Kenso Trabing [will never DM first] (Founder & CEO):
+  Here are a few recent milestones passed, on the marketing front: - We had our third blog post syndicated by Towards Data Science (top-tier machine learning blog with 560,000 subscribers ) - Also, just gave a two hour talk to the largest Ethereum meetup in the world , a week ago.  We’ve actually just agreed to a series on how Morphware can help people create original NFTs - Lastly, Tellor has agreed to sponsor the first few months of our usage and do some co-marketing around their integration int
+
+[2021-11-12 14:24:41] Kenso Trabing [will never DM first] (Founder & CEO):
+  Anyways, stay tuned 😺
+
+[2021-11-12 16:59:36] Kenso Trabing [will never DM first] (Founder & CEO):
+  Here are a few recent milestones passed, on the marketing front: - We had our third blog post syndicated by Towards Data Science (top-tier machine learning blog with 560,000 subscribers ) - Also, just gave a two hour talk to the largest Ethereum meetup in the world , a week ago.  We’ve actually just agreed to a series on how Morphware can help people create original NFTs - Lastly, Tellor has agreed to sponsor the first few months of our usage and do some co-marketing around their integration int
+
+[2021-11-12 18:19:13] Kenso Trabing [will never DM first] (Founder & CEO):
+  Here are a few recent milestones passed, on the marketing front: - We had our third blog post syndicated by Towards Data Science (top-tier machine learning blog with 560,000 subscribers ) - Also, just gave a two hour talk to the largest Ethereum meetup in the world , a week ago.  We’ve actually just agreed to a series on how Morphware can help people create original NFTs - Lastly, Tellor has agreed to sponsor the first few months of our usage and do some co-marketing around their integration int
+
+[2021-11-12 19:51:24] Kenso Trabing [will never DM first] (Founder & CEO):
+  We plan to hire Certik to audit the contracts
+
+[2021-11-12 21:39:22] Kenso Trabing [will never DM first] (Founder & CEO):
+  You just need to buy OXB to exchange it for MWT
+
+[2021-11-13 00:51:31] Kenso Trabing [will never DM first] (Founder & CEO):
+  To your other question, we are launching on Ethereum, as we have deep roots in that community
+
+[2021-11-13 00:55:55] Kenso Trabing [will never DM first] (Founder & CEO):
+  Morphware is a novel way for data scientists to connect with spare computing capacity, cheaper than they would otherwise be able to do on a service like AWS; in a completely decentralized capacity! Here are a few recent milestones passed, on the marketing front: - We had our third blog post syndicated by Towards Data Science (top-tier machine learning blog with 560,000 subscribers ) - Also, just gave a two hour talk to the largest Ethereum meetup in the world , a week ago.  We’ve actually just a
+
+[2021-11-14 19:52:44] Kenso Trabing [will never DM first] (Founder & CEO):
+  Stay tuned (little ML joke 🥁)
+
+[2021-11-14 20:40:06] Kenso Trabing [will never DM first] (Founder & CEO):
+  In addition to the skateboard, which is a one-of-one, we'll be releasing this t-shirt for community members who help us in our guerilla marketing initiatives
+
+[2021-11-15 08:07:45] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will know that soon
+
+[2021-11-16 11:24:28] Kenso Trabing [will never DM first] (Founder & CEO):
+  Morphware is a novel way for data scientists to connect with spare computing capacity, cheaper than they would otherwise be able to do on a service like AWS; in a completely decentralized capacity! Here are a few recent milestones passed, on the marketing front: - We had our third blog post syndicated by Towards Data Science (top-tier machine learning blog with 560,000 subscribers ) - Also, just gave a two hour talk to the largest Ethereum meetup in the world , a week ago.  We’ve actually just a
+
+[2021-11-16 14:59:39] Kenso Trabing [will never DM first] (Founder & CEO):
+  🔈🔊🔊 ANNOUNCEMENT 🔊🔉🔈 Morphware is no longer launching on Starter, tomorrow, and is announcing the creation its own launchpad.  The purpose of Morphware's launchpad will be to bring the highest quality projects to market.  The first project to launch on Morphware's launchpad is Morphware itself. There'll be much more information to come, right here in this community Telegram channel; in the coming days: so stay tuned.
+
+[2021-11-16 21:25:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  🔈🔊🔊 ANNOUNCEMENT 🔊🔉🔈 Morphware is no longer launching on Starter, tomorrow, and is announcing the creation its own launchpad.  The purpose of Morphware's launchpad will be to bring the highest quality projects to market.  The first project to launch on Morphware's launchpad is Morphware itself. I'm also announcing that we've proposed to Oxbull's leadership to pull the IDO; to focus firepower on our coming launchpad. There'll be much more information to come, right here in this community Telegram
+
+[2021-11-16 22:22:16] Kenso Trabing [will never DM first] (Founder & CEO):
+  We plan to launch on our own platform
+
+[2021-11-16 22:34:00] Kenso Trabing [will never DM first] (Founder & CEO):
+  One engineer estimated that we're roughly fifteen to twenty hours out, from being ready to rock; so I'd say that we're probably targeting the end of this month or the beginning of next month: to be conservative
+
+[2021-11-17 07:25:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will work something out so that anyone coming over from Starter or Oxbull is whitelisted
+
+[2021-11-17 09:59:48] Kenso Trabing [will never DM first] (Founder & CEO):
+  Please let us know, in this channel or via direct message, if this applies to you and we will do our best to accommodate you
+
+[2021-11-17 12:50:18] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will have more information about this, soon
+
+[2021-11-17 12:51:47] Kenso Trabing [will never DM first] (Founder & CEO):
+  This will be ready towards the end of next week
+
+[2021-11-18 13:34:40] Kenso Trabing [will never DM first] (Founder & CEO):
+  Reminder: Anyone who purchased $START or $OXB and previously planned on purchasing Morphware Tokens will be whitelisted on our new launchpad ( https://t.me/hyperscaler ) for life.
+[Links: , , https://t.me/hyperscaler]
+
+[2021-11-24 08:59:32] Kenso Trabing [will never DM first] (Founder & CEO):
+  Big news, but may not be able to announce until the middle of next month
+
+
+--- 2021-12 ---
+
+[2021-12-07 15:30:32] Kenso Trabing [will never DM first] (Founder & CEO):
+  Friends, Romans, countrymen; I have exciting news. We'll be launching on December 17th at 12 PM Eastern Time.  More information to follow, shortly.
+
+[2021-12-13 09:48:23] Kenso Trabing [will never DM first] (Founder & CEO):
+  Details of Morphware's Launch We will be offering the following APRs through our three-month staking pool: • 100% on 1-499,999 MWT staked • 200% on 500,000-999,999 MWT staked • 400% on 1,000,000+ MWT staked More details and instructions to follow.
+
+[2021-12-13 23:40:00] Kenso Trabing [will never DM first] (Founder & CEO):
+  More Details of Morphware's Launch We will be offering the following introductory APRs through our ninety day staking pool on the first 22,792,316.56435 MWT staked: • 400% on 1-499,999 MWT staked • 800% on 500,000-999,999 MWT staked • 1600% on 1,000,000+ MWT staked
+
+[2021-12-14 06:57:17] Kenso Trabing [will never DM first] (Founder & CEO):
+  👇 *IYDAK* 👇 We will be offering the following introductory APRs through our ninety day staking pool on the first 22,792,316.56435 MWT staked: • 400% on 1-499,999 MWT staked • 800% on 500,000-999,999 MWT staked • 1600% on 1,000,000+ MWT staked
+
+[2021-12-14 09:25:53] Kenso Trabing [will never DM first] (Founder & CEO):
+  👇 *ICYMI* 👇 We will be offering the following introductory APRs through our ninety day staking pool on the first 22,792,316.56435 MWT staked: • 400% on 1-499,999 MWT staked • 800% on 500,000-999,999 MWT staked • 1600% on 1,000,000+ MWT staked
+
+[2021-12-14 10:33:21] Kenso Trabing [will never DM first] (Founder & CEO):
+  The question then becomes, with this many tokens in circulation: will  Morphware Token be able to preserve its value in relation to the dollar or another fiat currency? I'll spare everyone, here, an inflation-related rant and what it means for Morphware Tokens to be burnable, but not mintable; and leave you with this: For the past six-and-a-half-months, our efforts have been almost uniformly engineering-oriented, in nature, and our costs have largely been legal; as we sought an opinion on whethe
+
+[2021-12-16 11:35:14] Kenso Trabing [will never DM first] (Founder & CEO):
+  🔉 Details of Morphware's Launch 🔊 We will launch, tomorrow at 12 PM Eastern Time at https://launchpad.morphware.org , which is not up; yet. The timespan to purchase Morphware Tokens will be from December 17th, 2021 to January 17th, 2022.  The timespan to stake Morphware tokens will be from December 24th, 2021 to December 31st, 2021. We ask that you complete the following KYC/AML process: https://verify-with.blockpass.org/?clientId=morphware_platform_launch_bc7c5&serviceName=Morphware%20Platform%
+
+[2021-12-16 15:23:02] Kenso Trabing [will never DM first] (Founder & CEO):
+  🔉 Details of Morphware's Launch 🔊 We will launch, tomorrow at 12 PM Eastern Time at https://launchpad.morphware.org , which is not up; yet. The timespan to purchase Morphware Tokens will be from December 17th, 2021 to January 17th, 2022.  The timespan to stake Morphware tokens will be from December 24th, 2021 to December 31st, 2021. We ask that you complete the following KYC/AML process: https://verify-with.blockpass.org/?clientId=morphware_platform_launch_bc7c5&serviceName=Morphware%20Platform%
+
+[2021-12-16 15:55:38] Kenso Trabing [will never DM first] (Founder & CEO):
+  🔉 Details of Morphware's Launch 🔊 We will launch, tomorrow at 12 PM Eastern Time at https://launchpad.morphware.org , which is not up; yet. The timespan to purchase Morphware Tokens will be from December 17th, 2021 to January 17th, 2022.  The timespan to stake Morphware tokens will be from December 24th, 2021 to December 31st, 2021. We ask that you complete the following KYC/AML process: https://verify-with.blockpass.org/?clientId=morphware_platform_launch_bc7c5&serviceName=Morphware%20Platform%
+
+[2021-12-16 18:11:36] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will launch a new website tomorrow, where you'll be able to buy
+
+[2021-12-16 18:16:22] Kenso Trabing [will never DM first] (Founder & CEO):
+  🔉 Details of Morphware's Launch 🔊 We will launch, tomorrow at 12 PM Eastern Time at https://launchpad.morphware.org , which is not up; yet. The timespan to purchase Morphware Tokens will be from December 17th, 2021 to January 17th, 2022.  The timespan to stake Morphware tokens will be from December 24th, 2021 to December 31st, 2021. We ask that you complete the following KYC/AML process: https://verify-with.blockpass.org/?clientId=morphware_platform_launch_bc7c5&serviceName=Morphware%20Platform%
+
+[2021-12-17 11:00:53] Kenso Trabing [will never DM first] (Founder & CEO):
+  Adding whitelisted addresses, now!
+
+[2021-12-17 11:30:13] Kenso Trabing [will never DM first] (Founder & CEO):
+  Whitelisted addresses are added!
+
+[2021-12-21 07:47:22] Kenso Trabing [will never DM first] (Founder & CEO):
+  I think next week
+
+[2021-12-22 11:31:09] Kenso Trabing [will never DM first] (Founder & CEO):
+  We've partnered with an extremely selective public relations firm that has deep domain expertise taking information about extremely technical cryptocurrency projects and distilling it into digestible chunks of data that can be interspersed across a variety of formats of media coverage
+
+[2021-12-22 11:33:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will spare no effort or expense at attempting to become number 33
+
+[2021-12-25 13:25:29] Kenso Trabing [will never DM first] (Founder & CEO):
+  🔈🔉🔊 Attention 🔊🔉🔈 It is with great pleasure that I am announcing a strategic partnership with a OX 51, an exciting new DAO
+
+[2021-12-29 14:30:48] Kenso Trabing [will never DM first] (Founder & CEO):
+  The way we plan to marginalize the negative externalities that such an event would have on the price is by focusing on increasing the twenty-four hour trading volume
+[FWD] The way we plan to marginalize the negative externalities that such an event would have on the price is by focusing on increasing the twenty-four hour trading volume
+
+[2021-12-29 14:30:48] Kenso Trabing [will never DM first] (Founder & CEO):
+  The way we plan to marginalize the negative externalities that such an event would have on the price is by focusing on increasing the twenty-four hour trading volume
+[FWD] The way we plan to marginalize the negative externalities that such an event would have on the price is by focusing on increasing the twenty-four hour trading volume
+
+[2021-12-31 11:02:23] Kenso Trabing [will never DM first] (Founder & CEO):
+  Curious to know how we're fostering a partnership with Tellor by integrating with their decentralized oracle? Join the Morphware channel on the Tellor Discord to find out!
+
+
+--- 2022-01 ---
+
+[2022-01-06 12:48:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  Anyone want to beta test a sports betting plugin in partnership with a startup by a data scientist who has worked with Geoffrey Hinton?
+
+[2022-01-17 13:22:42] Kenso Trabing [will never DM first] (Founder & CEO):
+  As a token of our appreciation, we're happy to announce that we will offer you and anyone else willing to guest post about their mining rig; a limited edition piece of swag: the black-and-white box logo tee
+
+[2022-01-18 08:44:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  We plan to leverage some of these economics by building our own boxes
+
+[2022-01-22 19:56:16] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will need a ton of that sort of help
+
+
+--- 2022-02 ---
+
+[2022-02-03 14:26:43] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be putting some documentation together about this, to aide in the process Looking forward to getting your feedback on that!
+
+[2022-02-04 10:21:21] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be on the schedule soon
+
+
+--- 2022-03 ---
+
+[2022-03-03 20:53:59] Kenso Trabing [will never DM first] (Founder & CEO):
+  We forecast that we will have 150 3060 Ti Founders Editions online by June 30th, 2022; so the hash rate of Morphware— the enterprise— won't be inconsequential
+
+[2022-03-09 07:55:56] Kenso Trabing [will never DM first] (Founder & CEO):
+  Anyways, we’ll be partnering with CoinFund, who will be looking over projects that we’re thinking about launching on our launchpad
+
+[2022-03-09 07:56:51] Kenso Trabing [will never DM first] (Founder & CEO):
+  Stay tuned for more information regarding this, and goood mooooooooorning Teeeeleeegraaaaam!
+
+[2022-03-15 09:41:14] Kenso Trabing [will never DM first] (Founder & CEO):
+  I, for one, like the product roadmap carousel that she originally had in the first purple-ish design
+
+[2022-03-23 13:26:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  We’re targeting the middle of next month
+
+[2022-03-30 03:24:21] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes, possibly exciting news coming soon 😃
+
+[2022-03-30 22:04:12] Kenso Trabing [will never DM first] (Founder & CEO):
+  No, not right now, but we will have a macOS build by the end of Q3
+
+
+--- 2022-04 ---
+
+[2022-04-04 21:43:03] Kenso Trabing [will never DM first] (Founder & CEO):
+  Hey everyone, we're going to need a little more time to reflect on the staking rewards, for the next pool.  There are a couple of moving parts, here, and it's going to take me a little more time to arrive at a solution that's equitable and manageable, so I appreciate your patience
+
+[2022-04-06 10:54:34] Kenso Trabing [will never DM first] (Founder & CEO):
+  Here's some coverage of our partnership with Harmony in CoinGape! https://coingape.com/ai-computing-network-morphware-gets-support-from-harmony/
+[Links: https://coingape.com/ai-computing-network-morphware-gets-support-from-harmony/]
+
+[2022-04-15 05:34:10] Kenso Trabing [will never DM first] (Founder & CEO):
+  They’re launching on Coinlist, but it’s already trading?
+
+[2022-04-16 10:04:49] Kenso Trabing [will never DM first] (Founder & CEO):
+  Exchange launchpads are also quite attractive
+
+[2022-04-16 10:10:34] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes, we will be on Harmony by the end of Q4
+
+[2022-04-16 10:10:54] Kenso Trabing [will never DM first] (Founder & CEO):
+  We’re already on Ethereum, but we will either bridge to Harmony or migrate
+
+[2022-04-21 09:07:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  If they aren’t hitting their development milestones and their community is unhappy, then it makes me wary
+
+[2022-04-29 22:58:51] Kenso Trabing [will never DM first] (Founder & CEO):
+  Mostly focused on executing on our roadmap, the rest of the year
+
+
+--- 2022-06 ---
+
+[2022-06-14 12:22:24] Kenso Trabing [will never DM first] (Founder & CEO):
+  Stay tuned ;)
+
+
+--- 2022-07 ---
+
+[2022-07-02 10:31:24] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will announce our plan once things are ultra-finalized
+
+
+--- 2022-08 ---
+
+[2022-08-03 15:26:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  Until then, we will launch another staking pool, albeit at a much lower rate than the last one
+
+[2022-08-03 15:43:27] Kenso Trabing [will never DM first] (Founder & CEO):
+  Alrighty, so with regards to milestones, here's the deal
+
+[2022-08-03 15:49:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  So walking back from said milestone, the bottom of this table tells us that the fully diluted market cap of Morphware Token would have to cross roughly half a billion dollars (in a bear market) to even compete
+
+[2022-08-03 16:02:29] Kenso Trabing [will never DM first] (Founder & CEO):
+  Anyways, coming back to your question, @SaqibR786 , the way that this will help us reach our milestones is that we'll essentially have a resource that contributes to the liquidity pool
+[Links: https://t.me/SaqibR786]
+
+[2022-08-07 17:04:14] Asim Jan (AI Lead):
+  @kensotrabing do we have a roadmap for MWT?
+[Links: https://t.me/kensotrabing]
+
+[2022-08-08 10:50:51] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will in the next few weeks
+
+[2022-08-23 15:59:48] Kenso Trabing [will never DM first] (Founder & CEO):
+  The strategy here is to leverage our low OPEX to subsidize a penetrative pricing model, while coming to better understand their needs as customers Then, we plan to accelerate parts of their workloads with proprietary semiconductor IP that we run on our FPGAs, further lowering the related OPEX and passing the savings onto the consumer; in an attempt to keep them on our platform
+
+
+--- 2022-09 ---
+
+[2022-09-03 16:47:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  How about mid next week?
+
+[2022-09-14 03:39:47] Asim Jan (AI Lead):
+  Notebookcheck.net : Nvidia RTX 40 launch schedule: RTX 4090 is allegedly releasing in October while the RTX 4080 and the RTX 4070 are presumably coming out in November. https://www.notebookcheck.net/Nvidia-RTX-40-launch-schedule-RTX-4090-is-allegedly-releasing-in-October-while-the-RTX-4080-and-the-RTX-4070-are-presumably-coming-out-in-November.650989.0.html
+[Links: Notebookcheck.net, https://www.notebookcheck.net/Nvidia-RTX-40-launch-schedule-RTX-4090-is-allegedly-releasing-in-October-while-the-
+
+[2022-09-20 17:35:12] Kenso Trabing [will never DM first] (Founder & CEO):
+  Everything’s great!  We’ve got a contract in hand from a prominent university system in South America! They’ll be our second batch of pilot users, in addition to doing some meaningful work in machine learning.  I’m meeting with our lawyer down here, to go over the contract on Friday and should have more updates next week!
+
+
+--- 2022-12 ---
+
+[2022-12-13 08:19:03] Kenso Trabing [will never DM first] (Founder & CEO):
+  Roadmap 2023: Town Hall Meeting January 15th, 2023 ·  1 PM Eastern Time Join Morphware founder and CEO Kenso Trabing to discuss the team's successes, obstacles, and next steps; in an AMA-like format on Morphware's community Telegram channel ( https://t.me/morphwarecommunity )!
+[Links: https://t.me/morphwarecommunity]
+
+[2022-12-29 05:54:49] Kenso Trabing [will never DM first] (Founder & CEO):
+  Gotta run, though; about to take off
+
+
+--- 2023-01 ---
+
+[2023-01-15 12:25:43] Khurram Bin Kamal (COO):
+  Ok great so first we will talk about the main purpose AI acceleration
+
+[2023-01-15 12:26:57] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes, that served as the basis of our partnership with Universidad Catolica: a prominent university system in Paraguay
+
+[2023-01-15 12:36:08] Khurram Bin Kamal (COO):
+  So have you made a road map for 23 and 24 and your plans for listing of the tokens
+
+[2023-01-15 12:44:47] Kenso Trabing [will never DM first] (Founder & CEO):
+  I was kind-of obsessed, before, about getting listed on Binance, but, now (especially in light of the FTX debacle), a lot of my time and attention has been focused on bringing the MWT-wBTC LP into fruition It might seem like I’m saying, “oh we didn’t want that anyway,” but that’s not true: we really wanted to get into a Binance program— and got pretty far along in talks with them— but there’s a recurring motif amongst all of these crypto firms that’re imploding: they’re centralized I think it’s 
+
+[2023-01-15 12:49:56] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will start building our first LP, this year
+
+[2023-01-15 13:22:41] Kenso Trabing [will never DM first] (Founder & CEO):
+  Thanks, this is a super important meeting about a potential partnership with a chip giant
+
+[2023-01-15 13:24:57] Khurram Bin Kamal (COO):
+  We will continue tomorrow
+
+[2023-01-16 12:11:27] Kenso Trabing [will never DM first] (Founder & CEO):
+  Main points for the timeline / 2023 roadmap: Q1 • Start institute with Universidad Catholica; complete jobs study (how many jobs we’ll create); and build a 10 GPU Beowulf cluster on campus : fulfilling our social impact requirement with the government Q2 • Sign a PPA with the concessions we want with the local power authority Q3 • Break ground on datacenter site 1; including the substation and actual site Q4 • Develop one piece of semiconductor IP on a Xilinx FPGA for either; start contributing 
+
+[2023-01-23 05:29:59] Kenso Trabing [will never DM first] (Founder & CEO):
+  @Chommpers can you look further into the LBP stuff, and the number & quality of GPUs needed to seriously compete as a rendering farm? We will probably need to punch above our weight, to make rendering customers absorb the switching cost
+[Links: https://t.me/Chommpers]
+
+[2023-01-23 15:28:21] Khurram Bin Kamal (COO):
+  In gpu rendering customers are charged by ob (octanebench score) which differ from gpu to gpu and 3090 provides 650 ob per hour with 350 Watts consumed and I have calculated per ob/hour in relation to watt and price and I have got simple 3090 gpu (not 3090 ti ) the best gpu. Normally rendering farms charges $0.0025 for low priority $0.005 for medium priority and $0.01 for high priority per ob per hour for their services either you use it as IaaS or SaaS it's basically the same with a little diff
+
+[2023-01-23 15:28:21] Khurram Bin Kamal (COO):
+  In gpu rendering customers are charged by ob (octanebench score) which differ from gpu to gpu and 3090 provides 650 ob per hour with 350 Watts consumed and I have calculated per ob/hour in relation to watt and price and I have got simple 3090 gpu (not 3090 ti ) the best gpu. Normally rendering farms charges $0.0025 for low priority $0.005 for medium priority and $0.01 for high priority per ob per hour for their services either you use it as IaaS or SaaS it's basically the same with a little diff
+
+[2023-01-23 15:28:21] Khurram Bin Kamal (COO):
+  In gpu rendering customers are charged by ob (octanebench score) which differ from gpu to gpu and 3090 provides 650 ob per hour with 350 Watts consumed and I have calculated per ob/hour in relation to watt and price and I have got simple 3090 gpu (not 3090 ti ) the best gpu. Normally rendering farms charges $0.0025 for low priority $0.005 for medium priority and $0.01 for high priority per ob per hour for their services either you use it as IaaS or SaaS it's basically the same with a little diff
+
+[2023-01-24 06:17:20] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will do a partnership with them / Oxbull if they can sell two million dollars worth of Morphware Token (10x the amount I sold to Harmony) I figure they should be able to 10x what little ol’ me can do
+
+[2023-01-24 06:17:20] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will do a partnership with them / Oxbull if they can sell two million dollars worth of Morphware Token (10x the amount I sold to Harmony) I figure they should be able to 10x what little ol’ me can do
+
+
+--- 2023-02 ---
+
+[2023-02-02 06:49:21] Kenso Trabing [will never DM first] (Founder & CEO):
+  I’ll post the roadmap tmrrw
+
+[2023-02-03 10:03:56] Kenso Trabing [will never DM first] (Founder & CEO):
+  Should have the roadmap up in a little bit
+
+[2023-02-03 11:04:36] Kenso Trabing [will never DM first] (Founder & CEO):
+  Hey gang, This is a a slightly modified version of the 2023 roadmap that I posted during the AMA, last month: Q1 • Begin mining on a 10 GPU Beowulf cluster.  Anything mined will be used for LPs or to cover overhead like electricity Q2 • Sign a PPA with the concessions we want with the local power authority Q3 • Break ground on datacenter site 1; including the substation and actual site Q4 • Develop one piece of semiconductor IP on a Xilinx FPGA for either You’ll notice that we’ve prioritized bui
+
+[2023-02-05 09:30:02] Khurram Bin Kamal (COO):
+  In 2025 when morphware token will reach ATH than we will surely have a meetup in Paraguay 🇵🇾 and than Bahamas 🇧🇸
+
+[2023-02-06 07:14:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  If there’s anything the community can do, we will try to mobilize in that direction; whether that’s outreach / donating to a related non-profit / awareness: please let us know
+
+[2023-02-22 08:00:17] Kenso Trabing [will never DM first] (Founder & CEO):
+  Full Text: Sure, here are two-to-three paragraphs targeting OX 51 with the idea of developing a clear value proposition: As a member of the OX 51 community, you already have a solid understanding of our cryptocurrency project and what it aims to achieve. However, it's important to continue developing and refining our value proposition to attract new members and keep our existing community engaged. Our value proposition is centered around providing a decentralized platform that offers fast and lo
+
+[2023-02-22 09:53:09] Kenso Trabing [will never DM first] (Founder & CEO):
+  This silky smooth voice is the voice we will build a community around
+
+[2023-02-26 22:00:16] Kenso Trabing [will never DM first] (Founder & CEO):
+  We plan to start as hosting for other people and then using that money to buy or even eventually manufacture equipment
+
+
+--- 2023-03 ---
+
+[2023-03-07 09:02:31] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will refill the Goerli faucet soon
+
+
+--- 2023-04 ---
+
+[2023-04-05 00:00:06] Kenso Trabing [will never DM first] (Founder & CEO):
+  $70k for the small exchanges everyone gets listed on with extra monthly fees for market makers
+
+
+--- 2023-06 ---
+
+[2023-06-07 10:54:19] Kenso Trabing [will never DM first] (Founder & CEO):
+  Lotta news in the crypto market recently, but we had a great team call yesterday and we’re going to have a baller one next week
+
+
+--- 2023-07 ---
+
+[2023-07-06 09:28:37] Kenso Trabing [will never DM first] (Founder & CEO):
+  Should we schedule one for the end of next week?
+
+[2023-07-17 20:22:41] Kenso Trabing [will never DM first] (Founder & CEO):
+  And finally, with regards to the roadmap: what we need to do is to focus on training custom LLMs for startups and SMEs but for that we either need more powerful GPUs or people on the network with more powerful GPUs @Asim_j1 , you have an A100 card, right?
+[Links: https://t.me/Asim_j1]
+
+
+--- 2023-08 ---
+
+[2023-08-25 09:45:58] Kenso Trabing [will never DM first] (Founder & CEO):
+  Great man About to deploy some of these GPUs in Paraguay for experimenting with smaller LLMs.  We’ve already been playing around with the 2.5 billion parameter version of LLaMa Penguin has actually offered to host our servers in the datacenter they’re building in Paraguay which helps us minimize our CAPEX and refocuses our attention on AI.  I personally think that this partnership is huge
+
+[2023-08-25 09:55:46] Kenso Trabing [will never DM first] (Founder & CEO):
+  The model training that we will offer will be 100% powered by renewable energy
+
+
+--- 2023-09 ---
+
+[2023-09-21 16:28:12] Kenso Trabing [will never DM first] (Founder & CEO):
+  Will be uploading three blog posts to our Medium ( medium.com/Morphware ) tmrrw and then continuing the series next week!  Check out our latest post about what GPUs are!
+[Links: medium.com/Morphware]
+
+[2023-09-22 21:54:47] Kenso Trabing [will never DM first] (Founder & CEO):
+  Stay tuned for more content next week!  Will be going technical
+
+[2023-09-22 21:54:47] Kenso Trabing [will never DM first] (Founder & CEO):
+  Stay tuned for more content next week!  Will be going technical
+
+[2023-09-25 17:47:55] Kenso Trabing [will never DM first] (Founder & CEO):
+  Hey guys, sorry I have the 100W+ transformer on another site today, so I can’t finish up today’s blog post the way I want it; so stay tuned for the post tomorrow
+
+[2023-09-26 18:07:35] Kenso Trabing [will never DM first] (Founder & CEO):
+  Hey gang, just wrapped up our weekly stand-up. First of all, @PascalCros : we discussed the roadmap and what we're going to do here is basically create a tree-like structure that forks based on different regulatory outcomes and market regimes that we anticipate in the rest of 2023 & 2024 Second: @AceCobra1 — we're going to be spacing the blog posts out a bit so we have a better chance for our posts to trend on Medium Third: we're going to be applying to ConsenSys' new pre-accelerator program ( h
+
+[2023-09-26 18:07:35] Kenso Trabing [will never DM first] (Founder & CEO):
+  Hey gang, just wrapped up our weekly stand-up. First of all, @PascalCros : we discussed the roadmap and what we're going to do here is basically create a tree-like structure that forks based on different regulatory outcomes and market regimes that we anticipate in the rest of 2023 & 2024 Second: @AceCobra1 — we're going to be spacing the blog posts out a bit so we have a better chance for our posts to trend on Medium Third: we're going to be applying to ConsenSys' new pre-accelerator program ( h
+
+[2023-09-26 18:07:35] Kenso Trabing [will never DM first] (Founder & CEO):
+  Hey gang, just wrapped up our weekly stand-up. First of all, @PascalCros : we discussed the roadmap and what we're going to do here is basically create a tree-like structure that forks based on different regulatory outcomes and market regimes that we anticipate in the rest of 2023 & 2024 Second: @AceCobra1 — we're going to be spacing the blog posts out a bit so we have a better chance for our posts to trend on Medium Third: we're going to be applying to ConsenSys' new pre-accelerator program ( h
+
+[2023-09-26 18:07:35] Kenso Trabing [will never DM first] (Founder & CEO):
+  Hey gang, just wrapped up our weekly stand-up. First of all, @PascalCros : we discussed the roadmap and what we're going to do here is basically create a tree-like structure that forks based on different regulatory outcomes and market regimes that we anticipate in the rest of 2023 & 2024 Second: @AceCobra1 — we're going to be spacing the blog posts out a bit so we have a better chance for our posts to trend on Medium Third: we're going to be applying to ConsenSys' new pre-accelerator program ( h
+
+
+--- 2023-11 ---
+
+[2023-11-09 06:54:38] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will never betray the trust of our community
+
+
+--- 2023-12 ---
+
+[2023-12-18 10:08:02] Kenso Trabing [will never DM first] (Founder & CEO):
+  Just grinding!  About to meet about fundraising in an hour ✍️
+
+[2023-12-19 09:59:00] Kenso Trabing [will never DM first] (Founder & CEO):
+  We’re working through some paperwork on our end, and then I should have a step-by-step roadmap as to how we’ll proceed
+
+[2023-12-25 09:18:59] Asim Jan (AI Lead):
+  Merry Christmas everyone, yes we will all be ready for 2024, market is moving in the right direction
+
+[2023-12-25 09:22:17] Asim Jan (AI Lead):
+  Yes, and I think there is enough done in the roadmap to launch and get funding going
+
+
+--- 2024-05 ---
+
+[2024-05-25 12:16:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  Organize it with Khurram and we will credit you
+
+[2024-05-26 09:18:13] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes, and we have an entire Gleam campaign we will be announcing soon
+
+[2024-05-26 13:02:32] Khurram Bin Kamal (COO):
+  Welcome everybody stay tuned for the mega launch of Morphware
+
+[2024-05-27 09:28:13] Kenso Trabing [will never DM first] (Founder & CEO):
+  There's a couple things we're going to snapshot and include in our 🚨 open source 🚨 airdrop calculation
+
+[2024-05-28 12:50:36] Kenso Trabing [will never DM first] (Founder & CEO):
+  We are launching on Fjord, soon
+
+[2024-05-28 17:35:39] Asim Jan (AI Lead):
+  @kensotrabing can't remember but was there a partnership with filecoin to handle data between peers?
+[Links: https://t.me/kensotrabing]
+
+
+--- 2024-06 ---
+
+[2024-06-07 16:44:52] Asim Jan (AI Lead):
+  Although I'm about to sleep in a few hours 😬
+
+[2024-06-26 09:13:03] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will release one soon
+
+[2024-06-26 09:14:20] Kenso Trabing [will never DM first] (Founder & CEO):
+  So our roadmap has to be very detailed, and part of it is predicated on how much money is in our treasury after TGE
+
+[2024-06-26 09:15:00] Kenso Trabing [will never DM first] (Founder & CEO):
+  So, we're honing in on those forecasts; will adjust the roadmap accordingly; and will release soon
+
+
+--- 2024-08 ---
+
+[2024-08-18 16:17:47] Asim Jan (AI Lead):
+  Thanks, we will have a demo up soon too for users to see how it works
+
+[2024-08-19 13:20:41] Asim Jan (AI Lead):
+  We will keep a variety of models on there, and it will be a lot cheaper to use
+
+[2024-08-20 03:11:28] Asim Jan (AI Lead):
+  Thats great to know, we will be working hard to get more cool features out there 💪🏼
+
+[2024-08-22 18:09:51] Asim Jan (AI Lead):
+  soon we will have the capacity for a bigger model, if not the 405b, maybe the 70b that is running in fp16 instead of 4-bit quantisation
+
+[2024-08-26 09:15:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  My thoughts, today Our Tokenomics: Building a Sustainable Ecosystem Tokenomics is the backbone of decentralized ecosystems, governing the economic mechanisms that allow these networks to thrive. A robust tokenomics framework is comprised of several key components: the capital formation process, the token distribution system, the value accrual system, the treasury shelf, and the vesting schedules for both the team and token buyers. Each of these elements plays a vital role in ensuring that the to
+
+[2024-08-26 09:15:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  One of the most important aspects of a tokenomics model is the management of the treasury and the implementation of a team vesting schedule. The treasury shelf is a reserve of tokens or capital held back from immediate circulation to ensure the long-term sustainability of the project. These reserves can be used for future development, marketing, strategic partnerships, or in times of financial need. By having a treasury shelf, the project can ensure that it has the resources necessary to continu
+
+
+--- 2024-09 ---
+
+[2024-09-02 13:18:05] Asim Jan (AI Lead):
+  We will also have loads more coming rapidly, eventually there will be services specific for web3 that will draw in more of the crypto market
+
+[2024-09-02 15:15:02] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be training some models from scratch but state of the art large language models require hundreds of millions of dollars in computer hardware to train; so we will not be doing that for some time if ever
+
+[2024-09-02 15:15:02] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be training some models from scratch but state of the art large language models require hundreds of millions of dollars in computer hardware to train; so we will not be doing that for some time if ever
+
+[2024-09-02 15:15:50] Kenso Trabing [will never DM first] (Founder & CEO):
+  What we plan to do is build low-cost services on top of these models, which we can do with access to cheap electricity
+
+[2024-09-02 16:00:45] Kenso Trabing [will never DM first] (Founder & CEO):
+  We are launching on Fjord Foundry this month
+
+[2024-09-02 16:01:50] Asim Jan (AI Lead):
+  We will offer fine tuning services, where you can build of an existing model and that way you will only need a small amount of data
+
+[2024-09-10 08:02:25] Kenso Trabing [will never DM first] (Founder & CEO):
+  We aren’t launching on Fjord
+
+[2024-09-10 08:07:05] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes, we will be releasing info about that soon, here
+
+[2024-09-11 10:55:19] Kenso Trabing [will never DM first] (Founder & CEO):
+  You may need your oven mitts on, for this one, because we’re about to post an absolute heater
+
+[2024-09-12 12:37:56] Kenso Trabing [will never DM first] (Founder & CEO):
+  About to live tweet the launch plan
+
+[2024-09-13 00:37:10] Kenso Trabing [will never DM first] (Founder & CEO):
+  I'd submit that the aggregate pane, in CME's FedWatch tool, still lends itself to us launching on the 18th because if you look at the rest of the calendar: money may be cheaper but the next FOMC meeting is after the election— which would make our enterprise risk almost 100% event-driven
+
+[2024-09-13 10:30:05] Kenso Trabing [will never DM first] (Founder & CEO):
+  we will have sophisticated anti-sniping measures in place that won't be announced until launch, to make everything as fair as possible
+
+[2024-09-16 05:13:30] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will have a 5/5 until there’s $5 million treasury built
+
+[2024-09-16 10:17:28] Kenso Trabing [will never DM first] (Founder & CEO):
+  ayyy yoooooo lizzy either gonna pump our bags or send them to dante's 9th level of hell
+
+[2024-09-17 17:43:21] Kenso Trabing [will never DM first] (Founder & CEO):
+  We're going to post it on Twitter and TG
+
+[2024-09-17 17:43:30] Kenso Trabing [will never DM first] (Founder & CEO):
+  But we're going to post it on Twitter first
+
+[2024-09-17 17:44:23] Kenso Trabing [will never DM first] (Founder & CEO):
+  Corrected: we're going to post it on Twitter first
+
+[2024-09-18 18:43:08] Khurram Bin Kamal (COO):
+  Yes after launching on Cex it will be removed
+
+[2024-09-18 20:20:22] Kenso Trabing [will never DM first] (Founder & CEO):
+  Team has been up all night and day working on the launch, so we're going to call it a night here, folks
+
+[2024-09-19 02:36:53] Kenso Trabing [will never DM first] (Founder & CEO):
+  i know a lot of projects put a bad taste in the web3 community's collective mouth, over the years, and we're going to try to do our part to lead the ecosystem back to the right path
+
+[2024-09-19 02:51:01] Kenso Trabing [will never DM first] (Founder & CEO):
+  we're going to keep them in place until we build the treasury enough for the project to reach escape velocity, by buying high-end Nvidia GPUs and Bitcoin mining equipment; so that we can turn electricity into value that is distributed across an accrual system
+
+[2024-09-19 02:54:41] Kenso Trabing [will never DM first] (Founder & CEO):
+  i think what we're working on is really special, though, and i want to negotiate listing fees from a position of strength; so let's let the project do its thing for a little while and see where this goes
+
+[2024-09-19 10:24:19] Khurram Bin Kamal (COO):
+  Very Good question Stay tuned for update on this specific question. It will be answered shortly
+
+[2024-09-19 11:24:28] Kenso Trabing [will never DM first] (Founder & CEO):
+  the team is juggling a thousand things right now, but we will address all of this in an upcoming twitter space
+
+[2024-09-19 15:32:14] Khurram Bin Kamal (COO):
+  Stay tuned for major announcements coming up on the weekend
+
+[2024-09-20 06:34:58] Kenso Trabing [will never DM first] (Founder & CEO):
+  Morphware.com is about to get that ultra upgrade
+[Links: Morphware.com]
+
+[2024-09-20 10:08:51] Khurram Bin Kamal (COO):
+  Thats about to change 😘😘
+
+[2024-09-20 16:59:11] Khurram Bin Kamal (COO):
+  Good things take time so stay tuned 🙈
+
+[2024-09-21 10:17:46] Khurram Bin Kamal (COO):
+  There are different type of resources here one and foremost is the power and second is the equipment. You can source equipment anytime and easily but cheap renewable hydroelectric power is not available everywhere so to make a PPA (power purchase agreement) at the cheapest available rates in the world is also a resource. Anyway stay tuned for more details they will be revealed shortly
+
+[2024-09-21 21:40:24] Kenso Trabing [will never DM first] (Founder & CEO):
+  video next week
+
+[2024-09-21 21:40:31] Kenso Trabing [will never DM first] (Founder & CEO):
+  recording of installation is next week
+
+[2024-09-21 22:57:04] Kenso Trabing [will never DM first] (Founder & CEO):
+  it will actually be lower soon because we will vest the remaining 10% of treasury
+
+[2024-09-22 11:16:40] Khurram Bin Kamal (COO):
+  Listed on Coingecko
+
+[2024-09-22 18:47:44] Asim Jan (AI Lead):
+  We will get gpt4o level models up there soon 💪🏽
+
+[2024-09-23 21:22:45] Khurram Bin Kamal (COO):
+  The long work has been done so just wait for more details to come next week and revenue will come shortly
+
+[2024-09-23 21:40:59] Khurram Bin Kamal (COO):
+  In this week we will release the videos
+
+[2024-09-24 14:44:25] Kenso Trabing [will never DM first] (Founder & CEO):
+  However in January, we will stand up a strong node in Paraguay
+
+[2024-09-24 14:45:47] Kenso Trabing [will never DM first] (Founder & CEO):
+  For the Paraguayan node, we will in the beginning
+
+[2024-09-24 14:48:50] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will have a couple of high VRAM nodes that will bootstrap the network
+
+[2024-09-24 14:49:19] Khurram Bin Kamal (COO):
+  As i told you we will have gamers gpu power also so its decentralised
+
+[2024-09-24 14:52:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be a DAO in 3-7 years
+
+[2024-09-24 16:50:37] Khurram Bin Kamal (COO):
+  Yes we will eat it we are hungry😜
+
+[2024-09-24 23:18:05] Khurram Bin Kamal (COO):
+  Stay tuned for further information it's all being released shortly
+
+[2024-09-25 08:20:02] Asim Jan (AI Lead):
+  We will be Paraguays Center of AI
+
+[2024-09-25 08:21:28] Asim Jan (AI Lead):
+  we will scale those to 100k cards eventually 😁
+
+[2024-09-25 12:08:48] Khurram Bin Kamal (COO):
+  This is because the contract is not renounced and for utility projects its never renounced and as morphware was listed 3 days before on coingecko its a normal protocol for coin gecko to write these things up they will remove them with the passage of time
+
+[2024-09-25 14:52:21] Kenso Trabing [will never DM first] (Founder & CEO):
+  Should be listed on locker.flokifi.com
+[Links: locker.flokifi.com]
+
+[2024-09-25 15:05:15] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will probably post tmrrw
+
+[2024-09-25 16:08:10] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will have timelines and all that soon
+
+[2024-09-26 07:22:29] Kenso Trabing [will never DM first] (Founder & CEO):
+  we will also be eventually putting the website up at .com
+
+[2024-09-27 10:17:07] Asim Jan (AI Lead):
+  A6000s hopefully end of next week
+
+[2024-09-27 23:17:14] Kenso Trabing [will never DM first] (Founder & CEO):
+  The way we plan to achieve this is a contemporary approach to DAO dynamics: - Community proposes things via the Governance mechanism, which governs the protocol - Users provide revenue to the Protocol - The Protocol funds various initiatives; say: model running and bitcoin mining
+
+[2024-09-28 07:27:55] Kenso Trabing [will never DM first] (Founder & CEO):
+  AI agents will need to pay one another We have a special set of smart contracts to reduce the fees and finality related to these sorts of transactions, which we will deploy on Kakarot zkEVM; which will bring our finality down from 12 seconds on Ethereum to 2 seconds This is with what's called an appchain
+
+[2024-09-29 00:01:18] Khurram Bin Kamal (COO):
+  Soon will be listed at coin market cap too
+
+[2024-09-30 08:28:46] Kenso Trabing [will never DM first] (Founder & CEO):
+  I think I understand what you're saying :) Once $10 million has been generated in tax, over time: we will remove the tax and list on a CEX
+
+[2024-09-30 08:38:28] Kenso Trabing [will never DM first] (Founder & CEO):
+  where crypto is about to become more of a formalized market
+
+[2024-09-30 17:52:12] Kenso Trabing [will never DM first] (Founder & CEO):
+  Our project is developing an L3 in partnership with Kakarot zkEVM to accelerate transaction times and lower transaction fees for AI agents
+
+[2024-09-30 18:14:16] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes but we will be launching an API soon
+
+[2024-09-30 18:15:48] Kenso Trabing [will never DM first] (Founder & CEO):
+  We plan to target langchain users, if you’re familiar with that package
+
+[2024-09-30 18:48:44] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be releasing all of that information in future videos
+
+[2024-09-30 19:13:04] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will eventually expand outside of Paraguay
+
+
+--- 2024-10 ---
+
+[2024-10-01 17:02:50] Kenso Trabing [will never DM first] (Founder & CEO):
+  yes, we will do scheduled tours
+
+[2024-10-02 16:30:11] Kenso Trabing [will never DM first] (Founder & CEO):
+  Then we will be at what we consider “escape velocity” in physics
+
+[2024-10-02 16:30:30] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will basically be making enough money to be able to grow the business
+
+[2024-10-02 16:44:53] Kenso Trabing [will never DM first] (Founder & CEO):
+  Will post here Friday or early next week, depending on a few things
+
+[2024-10-02 16:48:10] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will have a visitor center
+
+[2024-10-03 07:32:41] Kenso Trabing [will never DM first] (Founder & CEO):
+  So we will be the primary subscriber
+
+[2024-10-03 07:42:05] Khurram Bin Kamal (COO):
+  There are more than 10 big mining farms in Paraguay and its not just a random farm its about cheap electricity There are NO VC 😂😂 only small seed of $250k  and its already 100% unlocked so no vesting And NO PRODUCT is so hilarious 🤣 we will have the best working model Nvidia H200 gpu running 24 hours and earning revenue for the project bitcoin asics mining and mining btc for the project 😉
+
+[2024-10-03 08:07:42] Kenso Trabing [will never DM first] (Founder & CEO):
+  Now, we will continue the equipment purchases and fill out DC1 and then move everything to DC2
+
+[2024-10-03 08:35:57] Khurram Bin Kamal (COO):
+  Equity is more like in stock exchange here in crypto value  Accrual is the process by which a token ecosystem creates and maintains demand over time, while transforming that demand into captured value and this can be done in many ways
+
+[2024-10-04 07:57:55] Asim Jan (AI Lead):
+  we are building to generate value as we scale, so we will be constantly expanding equipment
+
+[2024-10-04 12:01:23] Kenso Trabing [will never DM first] (Founder & CEO):
+  Forgot my sunglasses at the gym, so I look a little funny, but I’m about to fly private for the first time with the Paraguayan government to go visit a 100 MW facility on the otherside of the country Looking forward to continuing to develop a relationship with them!
+
+[2024-10-04 14:14:39] Asim Jan (AI Lead):
+  Xmw also gives everyone a chance to invest in an opportunity that is unheard of in Paraguay. Most likely, we will be the biggest AI powerhouse in the country once we are established
+
+[2024-10-04 22:48:55] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will release details on our plans in the future, but right now: we’re buidling in silence as to not give the competition too much of an edge on what we’re doing
+
+[2024-10-05 03:35:34] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will still be far out of the red, with our cost structures in place
+
+[2024-10-05 09:39:04] Khurram Bin Kamal (COO):
+  For marketing i think its doing good that's why you are here and its all organic and for cex listing its too early the project is only 2 weeks old
+
+[2024-10-06 19:26:44] Kenso Trabing [will never DM first] (Founder & CEO):
+  The first pallet of fully configured higher end GPU servers arrive next week
+
+[2024-10-07 03:40:39] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be releasing that today
+
+[2024-10-07 03:44:11] Kenso Trabing [will never DM first] (Founder & CEO):
+  Anyways, we are going to revisit it today, streamline it, and get it up
+
+[2024-10-08 09:21:49] Asim Jan (AI Lead):
+  ETA on the A6000 Workstation has been updated to End of next week, when it arrives there will be photo updates to share. The plan is to get morphware.com running and functional on completely new hardware with improved security, data transfer between nodes and high performing GPUs. One this is all set up then we will scale to add more GPUs (A6000s) in the machine, along with adding more H200s to the pre-order list
+[Links: morphware.com]
+
+[2024-10-08 09:21:49] Asim Jan (AI Lead):
+  ETA on the A6000 Workstation has been updated to End of next week, when it arrives there will be photo updates to share. The plan is to get morphware.com running and functional on completely new hardware with improved security, data transfer between nodes and high performing GPUs. One this is all set up then we will scale to add more GPUs (A6000s) in the machine, along with adding more H200s to the pre-order list
+[Links: morphware.com]
+
+[2024-10-08 09:26:20] Asim Jan (AI Lead):
+  90562 sqm, as mentioned in the recent roadmap tweet
+
+[2024-10-08 11:23:34] Khurram Bin Kamal (COO):
+  Or if you are man of your words then we will believe everything you will say after today and if not than ............ hmm let the community decide what we should do to you 😜
+
+[2024-10-08 13:28:48] Asim Jan (AI Lead):
+  Finally, with regards to the H200 pre-order, it will be set to ship January and anytime up until then we can buy more cards to add to the server. The pre-order is ready and is being held by the Scan team to get the right parts in their configurator to provide a proper invoice. Right now, they have the H100 on there which can be ordered and shipped straight away, but we are looking at the H200 due to its almost double VRAM and performance compared to the H100. The order will be for 2 cards (aroun
+
+[2024-10-08 19:27:25] Asim Jan (AI Lead):
+  Please everyone remember that we will not DM you first, and if we have asked, make sure we have the admin tag in our name
+
+[2024-10-10 06:41:49] Khurram Bin Kamal (COO):
+  There are some major updates coming next week so stay tuned
+
+[2024-10-10 07:21:29] Khurram Bin Kamal (COO):
+  Yes we are in line with our roadmap infact we are ahead of our roadmap
+
+[2024-10-10 07:23:34] Khurram Bin Kamal (COO):
+  For cex listing its mentioned in our roadmap
+
+[2024-10-10 07:28:40] Khurram Bin Kamal (COO):
+  Yes our first priority will be web3 projects since they are easily convincable and then we will move forward to web2 companies
+
+[2024-10-10 10:32:55] Khurram Bin Kamal (COO):
+  We will also move our buy bot to there very soon.
+
+[2024-10-11 05:36:28] Asim Jan (AI Lead):
+  We have a full H200 server arriving next week!
+
+[2024-10-11 07:10:43] Asim Jan (AI Lead):
+  we were supposed to have 2 H200 cards in January, but I managed to pull some strings with a supplier from my old work to get 8x H200s in a server ready by next week
+
+[2024-10-11 07:41:40] Khurram Bin Kamal (COO):
+  Or in simple words we will provide api computational power to AI companies/projects
+
+[2024-10-11 21:54:45] Kenso Trabing [will never DM first] (Founder & CEO):
+  I would tell them the tortoise is about to start beating the hare
+
+[2024-10-12 07:53:18] Asim Jan (AI Lead):
+  Exciting news for everyone, the final payment for the H200 server has been paid! I have attached the invoice and proof of payment for everyone to see, and I have planned to visit Boston Limited next week to see how they operate and see their Labs where they build these huge servers. Possibly even bring the 150KG H200 server back home with me 🤪
+
+[2024-10-13 16:08:53] Khurram Bin Kamal (COO):
+  Tomorrow we will get the delivery schedule for it
+
+[2024-10-14 06:57:58] Khurram Bin Kamal (COO):
+  We will be releasing a complete competitive analysis paper shortly
+
+[2024-10-15 04:28:15] Khurram Bin Kamal (COO):
+  We have been offered free listing from a few t2 cex and we have asked them to please hold for a while Thank you 😊 🙏
+
+[2024-10-17 01:11:04] Kenso Trabing [will never DM first] (Founder & CEO):
+  that's the beauty of the Morphware Technology Park, which we're going to build in Paraguay
+
+[2024-10-18 05:59:41] Khurram Bin Kamal (COO):
+  Nmt more than 8 months launched XMW not even a month launched just give us this quarter and you will see results and FYI we are working on the potential partnerships with many big giants and things are shaping up nicely
+
+[2024-10-18 08:33:33] Khurram Bin Kamal (COO):
+  We have applied for regular listing and dont want to pay $5k for urgent listing
+
+[2024-10-19 11:29:02] Kenso Trabing [will never DM first] (Founder & CEO):
+  We plan to do another purchase once these first 20 are up
+
+[2024-10-21 09:46:02] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes we will build those but they will also be viewable in the pools
+
+[2024-10-23 17:07:45] Kenso Trabing [will never DM first] (Founder & CEO):
+  Ayo, I’m about to roast this bot
+
+[2024-10-23 17:13:04] Khurram Bin Kamal (COO):
+  If we will give huge discounts everyone will come
+
+[2024-10-23 17:16:20] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes, @Khurrambinkamal can you speak to how much money we would save if our H200 was in Paraguay instead of the UK? Perhaps obviously, we need that first one in the UK for testing purposes but after that we will deploy them in Paraguay
+[Links: https://t.me/Khurrambinkamal]
+
+[2024-10-23 17:19:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  So, we plan to undercut OpenAI on pricing and provide a comparable level of service
+
+[2024-10-24 06:07:14] Kenso Trabing [will never DM first] (Founder & CEO):
+  Earliest is October 2025, but we will be ramping up at three other sites until then
+
+[2024-10-25 12:42:27] Asim Jan (AI Lead):
+  Will be working hard to get it online by maybe end of next week
+
+[2024-10-25 12:55:37] Khurram Bin Kamal (COO):
+  Yes setting up a new tier 3data center of 90,000 plus square yards in 2 months is not possible and that's just the beginning and it will be Data Center 2 we already have leased the space for Data Center 1 and its ready to use and by next week asic miners will be place there 😀 and that too has multi mw capacity.
+
+[2024-10-27 10:20:25] Asim Jan (AI Lead):
+  Great, getting some rest in this weekend, will have wife and kids on holiday next week so I can work day and night 💪🏼
+
+[2024-10-29 06:34:18] Asim Jan (AI Lead):
+  We will update everyone soon
+
+[2024-10-29 06:35:02] Asim Jan (AI Lead):
+  The power infrastructure needs to be upgraded a bit to handle the load on the beast, but looking at early next week having it all up and running
+
+
+--- 2024-11 ---
+
+[2024-11-02 16:31:36] Khurram Bin Kamal (COO):
+  Soon it will be announced so stay tuned for the planning of the DC2 land we can't disclose that right now but do google about the power requirements for AI sector in 2025 and having access to a 500 MW sub station 🚉 is how significant.
+
+[2024-11-02 17:20:05] Khurram Bin Kamal (COO):
+  Please stay tuned for official announcement.
+
+[2024-11-03 04:01:42] Khurram Bin Kamal (COO):
+  Updated roadmap will be uploaded soon
+
+[2024-11-03 06:04:22] Kenso Trabing [will never DM first] (Founder & CEO):
+  then, we will ramp up to 3 MW there
+
+[2024-11-03 06:09:06] Kenso Trabing [will never DM first] (Founder & CEO):
+  we are going to spool up AI ops there and call this DC1.5
+
+[2024-11-03 06:25:02] Kenso Trabing [will never DM first] (Founder & CEO):
+  because we will eventually be pulling from not one, but two dams
+
+[2024-11-03 06:27:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  well, we are seeking a partnership with the government, here
+
+[2024-11-04 09:44:45] Khurram Bin Kamal (COO):
+  The electricity board is called ANDE and they dont have partnership with any one they have PPA with every one
+
+[2024-11-04 12:19:34] Khurram Bin Kamal (COO):
+  Cex listing is next quarter
+
+[2024-11-04 12:28:54] Khurram Bin Kamal (COO):
+  An updated roadmap will be uploaded soon
+
+[2024-11-05 17:55:42] Asim Jan (AI Lead):
+  So it's in progress, there's some serious power requirements required to get it running, and it required complete rewiring and a Battery system as a UPS to make sure there are no hiccups or accidents. These servers require the whole board replaced if it gets damaged. The electricians have been working on this but the batteries are due Friday to complete the work. Till then, everything else will be done and then we will explain the whole set up for that
+
+[2024-11-05 17:59:48] Asim Jan (AI Lead):
+  The A6000 Workstation is also expected to be delivered by early next week, that will also be commissioned by end of next week
+
+[2024-11-05 18:00:59] Asim Jan (AI Lead):
+  We are also making big moves this week regarding further hardware, which if successful we will announce shortly after
+
+[2024-11-06 05:15:01] Khurram Bin Kamal (COO):
+  CMC is applied and will be listed there soon
+
+[2024-11-06 14:34:15] Khurram Bin Kamal (COO):
+  Don't know what's going on with CMC. We asked about our listing and their reply was to pay $5000 if you want urgent listing
+
+[2024-11-06 14:53:50] Khurram Bin Kamal (COO):
+  In a week we will have AMA to update on progress and about all developments
+
+[2024-11-06 15:30:02] Khurram Bin Kamal (COO):
+  There will be no inflation because there are no morphware tokens to distribute as a reward. And as far as AI models are concerned we will provide HPC to other AI companies and we are also developing our own AI models to be used by general public
+
+[2024-11-07 05:43:34] Khurram Bin Kamal (COO):
+  Yes it is possible to get cheaper compute power we will be having A6000 GPU for that
+
+[2024-11-10 00:45:30] Khurram Bin Kamal (COO):
+  Trust wallet pick their price data from CMC so it will show when its listed on CMC don't worry 😉
+
+[2024-11-10 04:50:24] Kenso Trabing [will never DM first] (Founder & CEO):
+  Long story short, I think we will be able to improve latency time in Paraguay dramatically because we’ve also spoken extensively with industry partners here and REDIEX, the FDI module in the ministry of industry and commerce about this
+
+[2024-11-10 05:09:10] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be talking about one, possibly this week
+
+[2024-11-12 10:16:04] Khurram Bin Kamal (COO):
+  Asics and gpus will run at the same time right now but when we will expand to 100MW  and more hardware is online than gpu will be prioritise
+
+[2024-11-13 12:33:57] Kenso Trabing [will never DM first] (Founder & CEO):
+  Once treasury hits 10 million, we will remove the tax
+
+[2024-11-13 15:43:56] Kenso Trabing [will never DM first] (Founder & CEO):
+  Buybacks start next week
+
+[2024-11-13 15:53:57] Kenso Trabing [will never DM first] (Founder & CEO):
+  Our miner actually isn't listed on there
+
+[2024-11-13 15:54:54] Kenso Trabing [will never DM first] (Founder & CEO):
+  again, along the way: we plan to fill out the first 3 MW with taxes
+
+[2024-11-13 16:15:59] Kenso Trabing [will never DM first] (Founder & CEO):
+  not getting a venture-type deal: we're way past that-- but listing on binance
+
+[2024-11-13 16:19:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  because it's a cool project, and people are complaining about the quality of the projects they're listing right now
+
+[2024-11-14 05:31:47] Asim Jan (AI Lead):
+  There is definitely plans to integrate the token internally, the goal is to capture activity of compute and record it on the blockchain. We are still brainstorming the best method for this and have a few ideas in mind, but its too early to commit just yet. Once we have the systems running and our API useable by everyone then we will work in testing XMW utilities with this
+
+[2024-11-14 05:38:06] Khurram Bin Kamal (COO):
+  We are doing the same thing which you are suggesting and it's even written in our roadmap very clearly
+
+[2024-11-15 08:44:08] Kenso Trabing [will never DM first] (Founder & CEO):
+  the buybacks? we will lock them up for a year, but have an even better plan that we will announce soon
+
+[2024-11-15 17:23:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be talking more about the virtous cycle, soon; but it's pretty simple from a high level
+
+[2024-11-16 08:34:46] Khurram Bin Kamal (COO):
+  Aah you choose the weekend time to raise your question once again about web2 payments and i think you are a little impatient. As i have told you most probably 3 or 4 times that revenues from web2 also will also be used for buyback and we are more focusing on web3 projects but you are insisting that web2 revenues will be more ok fine lets take your stance that web2 rev will be more but at the end of the month the total revenue will be counted as one either its from web2 or web3 and from that tota
+
+[2024-11-16 08:43:12] Kenso Trabing [will never DM first] (Founder & CEO):
+  It means when our mining pool pays us (I believe when we hit 0.1 BTC mined), we will redistribute according to a predetermined snapshot
+
+[2024-11-16 08:49:09] Kenso Trabing [will never DM first] (Founder & CEO):
+  Eventually, and I mean in 3-7 years, Morphware will be a DAO and we will all be able to vote on the nature of the value accrual system
+
+[2024-11-16 08:53:12] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will announce the nature of the snapshot and associated mechanisms, this upcoming week
+
+[2024-11-16 11:11:40] Kenso Trabing [will never DM first] (Founder & CEO):
+  I have some IRL things to attend to, now; which unfortunately are not Morphware related: but this is a huge milestone for the project! We have been down here for almost three years working on this and we’re just getting started!!!
+
+[2024-11-16 17:19:32] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will probably fold on Monday
+
+[2024-11-16 17:42:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  About to cross 0.001 BTC mined, and our token has been live for less than two months!
+
+[2024-11-16 18:37:39] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be making an announcement on Monday about our plans
+
+[2024-11-16 20:13:28] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes, we are going to be hosting low cost LLMs
+
+[2024-11-16 20:19:50] Kenso Trabing [will never DM first] (Founder & CEO):
+  I’m gonna make every goofy MFer selling at these prices regret it
+
+[2024-11-17 07:07:46] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will do a $16k buyback in honor of this
+
+[2024-11-17 07:11:25] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes, we will lock this upcoming week
+
+[2024-11-17 09:16:42] Khurram Bin Kamal (COO):
+  Roadmap is done
+
+[2024-11-17 09:17:09] Kenso Trabing [will never DM first] (Founder & CEO):
+  /roadmap
+[Links: ]
+
+[2024-11-17 09:21:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will send it back to GFX for an update kiska
+[Links: ]
+
+[2024-11-17 15:01:53] Khurram Bin Kamal (COO):
+  We are working with nvidia and we are their only customer of h200 in web3 world 🌎 cex listing are planned in Q1 2025
+
+[2024-11-18 13:13:27] Khurram Bin Kamal (COO):
+  There is an updated roadmap and now we planning L1
+
+[2024-11-18 13:13:34] Khurram Bin Kamal (COO):
+  /roadmap
+[Links: ]
+
+[2024-11-19 07:59:13] Asim Jan (AI Lead):
+  Sure, the last state we have an agent ready with tools to do a bunch of TA on a ticker and then use that information to give a trend info along with additional queries by the user. We plan to expand on this to see how a users portfolio can be analysed and whats best performing etc
+
+[2024-11-19 20:37:53] Kenso Trabing [will never DM first] (Founder & CEO):
+  Next week
+
+[2024-11-19 20:45:30] Kenso Trabing [will never DM first] (Founder & CEO):
+  I’m gonna write a blog post about it, and then publish it after the fact
+
+[2024-11-19 23:24:51] Kenso Trabing [will never DM first] (Founder & CEO):
+  I think what’s cool about Morphware is that we are going to use linear returns (mining) to bootstrap geometric returns (AI)
+
+[2024-11-19 23:42:53] Kenso Trabing [will never DM first] (Founder & CEO):
+  A thread is coming soon about all this
+
+[2024-11-20 17:47:59] Adrian Blust (Head of Marketing):
+  Hey folks! Excited to kick off the Morphware Tech Space podcast series, designed to keep you all informed and up to speed with everything we're building as well how it all works. Stay tuned on X, TikTok, YouTube or our IG for all the insights and updates
+
+[2024-11-22 17:13:04] Kenso Trabing [will never DM first] (Founder & CEO):
+  We've thought about staking, but right now we plan to use snapshots
+
+[2024-11-22 20:41:34] Kenso Trabing [will never DM first] (Founder & CEO):
+  We have incredible news about to come out
+
+[2024-11-23 07:55:36] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will also house our GPUs in there and have a free coding bootcamp
+
+[2024-11-23 07:57:44] Kenso Trabing [will never DM first] (Founder & CEO):
+  If we go that route, we will play the Halo music on a loop
+
+[2024-11-23 08:02:59] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will start construction on this soon
+
+[2024-11-25 13:15:54] Khurram Bin Kamal (COO):
+  Here’s my entry for the thread contest. I spent a lot of time crafting this to explain why I am bullish on $XMW , its roadmap, and the impact $XMW will have on the AI industry, among other things. https://x.com/bossman_994/status/1861089439289623009?s=46&t=DBd267i-C9TYflgMfRxVnQ
+[Links: , , https://x.com/bossman_994/status/1861089439289623009?s=46&t=DBd267i-C9TYflgMfRxVnQ]
+
+[2024-11-25 15:52:28] Kenso Trabing [will never DM first] (Founder & CEO):
+  It's about to be so litty mclitterson
+
+[2024-11-26 03:38:29] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be opening up a merch store as well with little red foam spheres for sale, for these clowns to wear
+
+[2024-11-26 08:15:36] Khurram Bin Kamal (COO):
+  You are reading it all wrong and are mixing up the wallets. Tax treasury wallets and project treasury wallets are all different. So whats your question just ask the question and we will clarify all to you.
+
+[2024-11-26 11:07:57] Khurram Bin Kamal (COO):
+  End of Q1 2025 is expected but very soon we will release the demo video
+
+[2024-11-26 22:34:14] Asim Jan (AI Lead):
+  When we do AI, think Google, azure, Aws. We are going to build Datacenters like Elon building xAI
+
+[2024-11-27 13:54:30] Khurram Bin Kamal (COO):
+  Taxes and Cex listing are not related please don't mix them
+
+[2024-11-28 08:21:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be reviewing that later and making an announcement Monday; due to the holiday weekend in the US
+
+[2024-11-28 19:23:59] Khurram Bin Kamal (COO):
+  If we put all into buyback from where we will get new miners to scale 🤔
+
+[2024-11-29 07:02:52] Khurram Bin Kamal (COO):
+  I dont think so we will move all our equipment to our own place
+
+[2024-11-30 06:12:11] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will continue to make life miserable for sellers
+
+[2024-11-30 07:16:40] Khurram Bin Kamal (COO):
+  Render is offering €2 per 200 obh for this tier 1 and we will offer half price like $1.1 for 200 obh for this tier 😂😂
+
+
+--- 2024-12 ---
+
+[2024-12-01 14:14:54] Khurram Bin Kamal (COO):
+  /roadmap
+[Links: ]
+
+[2024-12-01 17:27:09] Khurram Bin Kamal (COO):
+  Cex listing in Q1
+
+[2024-12-02 06:17:47] Adrian Blust (Head of Marketing):
+  Gmorphin everyone. Stay tuned for exciting news we’ll be publishing this morning EST. Can’t wait to share with you all!
+
+[2024-12-03 20:14:39] Adrian Blust (Head of Marketing):
+  Hey gang! Stay tuned for a recap and stream of updates from our Head of AI, Asim Jan for tomorrow's Morphware Tech Space. Incredible how much we got through in the past few days already this week, it was hard to pack into one clip! Also just want to shout this whole community! Yall work mad hard and show tons of love, appreciate yall!
+
+[2024-12-04 05:16:15] Kenso Trabing [will never DM first] (Founder & CEO):
+  Also, the pool paid out the first $5k and we are working on the first buyback and we will also be adding liquidity with the tokens from that buyback
+
+[2024-12-08 17:00:19] Asim Jan (AI Lead):
+  SuperPods are designed to build and train the biggest models, so with that kind of compute we will be exporting AI to a lot of big companies
+
+[2024-12-09 07:38:48] Khurram Bin Kamal (COO):
+  Next week more are coming
+
+[2024-12-10 04:21:48] Asim Jan (AI Lead):
+  Hey all, @kensotrabing has been very busy cooking the last week, once he is back we will get everything sorted out with locking tokens and payment for thread winners
+[Links: https://t.me/kensotrabing]
+
+[2024-12-12 05:29:37] Khurram Bin Kamal (COO):
+  Team 15 % which is locked until 24 months and 10% treasury wallet which will be used for CEX listing liquidity and 15% treasury wallet which is locked 🔒
+
+[2024-12-18 04:37:01] Khurram Bin Kamal (COO):
+  Next week another order
+
+[2024-12-18 12:33:37] Khurram Bin Kamal (COO):
+  We will list in Q1 2025
+
+[2024-12-19 11:17:44] Khurram Bin Kamal (COO):
+  Then we will make it Greater and Greatest of All time 😂😂
+
+[2024-12-19 15:40:28] Khurram Bin Kamal (COO):
+  S21 XP is on backorder but our next shipment will be S21 next week
+
+[2024-12-20 06:29:58] Kenso Trabing [will never DM first] (Founder & CEO):
+  Not financial advice, but for all of crypto I believe we are about to enter the bull run of bull runs; if no other reason than Trump He is going to blow the lid off the market
+
+[2024-12-20 21:51:58] Khurram Bin Kamal (COO):
+  Next week shipment of the latest generation S21 Antminers is getting ready today
+
+[2024-12-21 12:36:13] Khurram Bin Kamal (COO):
+  Getting electricity is one thing and filling it with miners is another thing for each MW you need more than $1M worth of miners so for 100MW we will need approximately $100M worth of miners. And 1% of our first goal will require around 90 MW of electricity depending upon the model.
+
+[2024-12-24 16:25:10] Khurram Bin Kamal (COO):
+  Not current miners but all the miners we have ordered and paid for and are in transit and all will reach in January 2025. After that we will disclose the plan for February.
+
+[2024-12-25 11:31:58] Khurram Bin Kamal (COO):
+  We will also announce it on twitter tomorrow
+
+[2024-12-25 11:39:44] Khurram Bin Kamal (COO):
+  Definitely AI because AI gives 25 times more revenue per mega watt than btc mining When tax wallet reaches $10m tax will be removed and its at around 30% mark No we will also be mining Doge Coin, Litecoin and a few others but our major focus will be on BTC.
+
+[2024-12-25 15:28:58] Kenso Trabing [will never DM first] (Founder & CEO):
+  All AI agents need compute, though; and since most development targets Nvidia GPUs because of the range of APIs Nvidia’s CUDA architecture provides for: we will win this race
+
+[2024-12-26 06:25:34] Kenso Trabing [will never DM first] (Founder & CEO):
+  Substation at this site was just upgraded to a 41MW transformer IIRC, a few weeks ago, and we will probably take another 6 MW at that site
+
+[2024-12-28 08:41:26] Asim Jan (AI Lead):
+  Got quite a few things happening, completing the end to end to having an Agent live on Morphware hardware, following this we will ramp up the types of agents and then build some UI to interact with them on morphware.com API going live with live payments on morphware.com very soon, a few things left then we will have it running. Working on some docs to onboard projects with our API integration. We are also working on image generation through our UI, that will also be baked in to Morphware.com
+[Li
+
+[2024-12-28 08:41:26] Asim Jan (AI Lead):
+  Got quite a few things happening, completing the end to end to having an Agent live on Morphware hardware, following this we will ramp up the types of agents and then build some UI to interact with them on morphware.com API going live with live payments on morphware.com very soon, a few things left then we will have it running. Working on some docs to onboard projects with our API integration. We are also working on image generation through our UI, that will also be baked in to Morphware.com
+[Li
+
+
+--- 2025-01 ---
+
+[2025-01-01 15:57:26] Asim Jan (AI Lead):
+  soon enough we will give a demo
+
+[2025-01-02 03:02:57] Khurram Bin Kamal (COO):
+  Yes we are merged mining fractal bitcoin and HTR coin also along with bitcoin that's for the mining side stay tuned for AI side surprise shortly
+
+[2025-01-02 03:04:28] Khurram Bin Kamal (COO):
+  It's merged mining meaning we will mine htr and fractal bitcoin along with bitcoin mining
+
+[2025-01-02 03:08:27] Khurram Bin Kamal (COO):
+  And soon we will add two more coins in our merged mining operations then we will mine 5 coins at the same time. They are NMC coin and ELA coin.
+
+[2025-01-02 03:26:27] Kenso Trabing [will never DM first] (Founder & CEO):
+  And then we will buy more miners, and get those online! Goooooooooood moooooooooooooorniiiiiiiing Teeeeeleeeeegraaaaaaaaaaaaam!
+
+[2025-01-02 10:31:58] Kenso Trabing [will never DM first] (Founder & CEO):
+  We are going to hook them up to the H200
+
+[2025-01-03 19:59:34] Kenso Trabing [will never DM first] (Founder & CEO):
+  Next month
+
+[2025-01-03 21:02:42] Khurram Bin Kamal (COO):
+  First of all we will have our own source to generate api calls for our AI agents so we won't have to rely on third party
+
+[2025-01-04 03:44:26] Khurram Bin Kamal (COO):
+  Different models have different efficency these are S19 models previous ones were S21 and next week again it will be S21 models
+
+[2025-01-04 14:32:33] Khurram Bin Kamal (COO):
+  Then we will get ready for next shipment of miners 😂😂
+
+[2025-01-04 16:19:51] Khurram Bin Kamal (COO):
+  So right now we are focusing to develop our own AI AGENTS so that we will be the first web3 project to have its own agents running on its own infrastructure no third party like AZZURE, AWS or Google Cloud will be involved. So we will have double revenue stream from ai agent side and from infrastructure side just like a double edged sword 😝
+
+[2025-01-04 16:19:51] Khurram Bin Kamal (COO):
+  So right now we are focusing to develop our own AI AGENTS so that we will be the first web3 project to have its own agents running on its own infrastructure no third party like AZZURE, AWS or Google Cloud will be involved. So we will have double revenue stream from ai agent side and from infrastructure side just like a double edged sword 😝
+
+[2025-01-04 16:19:51] Khurram Bin Kamal (COO):
+  And since we will have ample capacity on the infrastructure side apart from being able to support our own AI AGENTS we will also provide HPC (high performance computation) to other ai projects at competitive rates.
+[FWD] And since we will have ample capacity on the infrastructure side apart from being able to support our own AI AGENTS we will also provide HPC (high performance computation) to other ai projects at competitive rates.
+
+[2025-01-04 16:19:51] Khurram Bin Kamal (COO):
+  And since we will have ample capacity on the infrastructure side apart from being able to support our own AI AGENTS we will also provide HPC (high performance computation) to other ai projects at competitive rates.
+[FWD] And since we will have ample capacity on the infrastructure side apart from being able to support our own AI AGENTS we will also provide HPC (high performance computation) to other ai projects at competitive rates.
+
+[2025-01-04 16:19:51] Khurram Bin Kamal (COO):
+  And since we will have ample capacity on the infrastructure side apart from being able to support our own AI AGENTS we will also provide HPC (high performance computation) to other ai projects at competitive rates.
+[FWD] And since we will have ample capacity on the infrastructure side apart from being able to support our own AI AGENTS we will also provide HPC (high performance computation) to other ai projects at competitive rates.
+
+[2025-01-04 16:19:51] Khurram Bin Kamal (COO):
+  And since we will have ample capacity on the infrastructure side apart from being able to support our own AI AGENTS we will also provide HPC (high performance computation) to other ai projects at competitive rates.
+[FWD] And since we will have ample capacity on the infrastructure side apart from being able to support our own AI AGENTS we will also provide HPC (high performance computation) to other ai projects at competitive rates.
+
+[2025-01-04 16:56:40] Asim Jan (AI Lead):
+  So we will provide the capability and also host every users agent on the Morphware Cluster
+
+[2025-01-06 20:55:22] Adrian Blust (Head of Marketing):
+  Unfortunately myself and our media company Tonal Media responsible for all of Morphware's content have been let go from the Morphware team. I’ll still be here in the community, but we will no longer be managing the content, videos, or marketing. Im confident we made the best work in the space together, and we made it a mission to show the best of Morphware. Here’s a little recap of our work to leave for yall. If you all have enjoyed the content, feel free to reach out and give me a shout here or
+
+[2025-01-07 08:06:51] Kenso Trabing [will never DM first] (Founder & CEO):
+  Right now, 8x Nvidia H200s Next month: 8x Nvidia B200s added
+
+[2025-01-07 14:08:37] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will make an announcement soon about that
+
+[2025-01-07 15:01:13] Asim Jan (AI Lead):
+  We will soon have it that anyone can host agents for their projects 🐈‍⬛
+
+[2025-01-08 06:58:42] Khurram Bin Kamal (COO):
+  Stay tuned for more information
+
+[2025-01-08 07:01:19] Khurram Bin Kamal (COO):
+  Stay tuned for more information
+
+[2025-01-08 17:39:06] Kenso Trabing [will never DM first] (Founder & CEO):
+  I remember having a launchpad trying to convince me this was a tier 1 exchange Absolute bozos
+
+[2025-01-09 09:23:14] Khurram Bin Kamal (COO):
+  Stay tuned 😉
+
+[2025-01-11 12:17:42] Kenso Trabing [will never DM first] (Founder & CEO):
+  If it’s Binance or Coinbase, we will consider taking tokens out of the treasury
+
+[2025-01-11 12:38:52] Kenso Trabing [will never DM first] (Founder & CEO):
+  A CEX listing for many projects is a mirage in a desert of progress
+
+[2025-01-11 12:40:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  A CEX listing will be but a punctuation mark in our journey to the top
+
+[2025-01-11 13:05:45] Kenso Trabing [will never DM first] (Founder & CEO):
+  We are building great relationships with power player miner vendors, and are almost ready to make our biggest purchase yet
+
+[2025-01-11 13:06:20] Kenso Trabing [will never DM first] (Founder & CEO):
+  The amount of miners we will purchase will eclipse our entire fleet
+
+[2025-01-11 13:41:38] Kenso Trabing [will never DM first] (Founder & CEO):
+  If Bitcoin stays here, I think we will be one of the biggest projects in Web3
+
+[2025-01-11 13:55:58] Kenso Trabing [will never DM first] (Founder & CEO):
+  We plan to utilize all of it, with many data centers
+
+[2025-01-11 13:57:25] Kenso Trabing [will never DM first] (Founder & CEO):
+  The main market we will target in partnership with them is Brazil
+
+[2025-01-11 13:57:25] Kenso Trabing [will never DM first] (Founder & CEO):
+  The main market we will target in partnership with them is Brazil
+
+[2025-01-11 14:43:05] Kenso Trabing [will never DM first] (Founder & CEO):
+  Will get back to everyone with approx timeframes, towards the end of next week
+
+[2025-01-13 15:59:53] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will remove it after $10 million is accrued in treasury
+
+[2025-01-14 15:45:40] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be doing much more than that soon 🫡
+
+[2025-01-14 16:30:22] Kenso Trabing [will never DM first] (Founder & CEO):
+  I believe we will be one of the last projects standing, simply because we’re able to generate revenues without selling the token
+
+[2025-01-15 09:17:10] Khurram Bin Kamal (COO):
+  We have a large team with some members not listed on the website. Everyone is working tirelessly to propel this project into the top 50.
+
+[2025-01-16 13:27:55] Kenso Trabing [will never DM first] (Founder & CEO):
+  Listing on exchanges is actually not hard
+
+[2025-01-17 03:42:46] Kenso Trabing [will never DM first] (Founder & CEO):
+  We can't officially say we have a partnership until we have two exchange listing agreements in place, but they're going to introduce us to some exchanges even though nothing is official yet and I'm really excited about the possibility of working with them
+
+[2025-01-17 04:45:52] Asim Jan (AI Lead):
+  Sure, so these agents will basically be living on the MW tech stack, available 24/7 with a click of a button. Very easy to deploy and start talking too. Thats the first main and big advantage, no code and we handle everything through your MW account. Projects like AI16z require the user to deploy the code and get it hosted somewhere to make it run 24/7 which is too technical for a lot of people. Next, we are getting our initial Degen agent out into beta, that can have access to tools such as pul
+
+[2025-01-17 05:05:51] Asim Jan (AI Lead):
+  So we will have 2 sets of APIs
+
+[2025-01-17 15:27:20] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes we will be doing a big buyback in Feb
+
+[2025-01-17 17:54:27] Khurram Bin Kamal (COO):
+  Just stay tuned 😉
+
+[2025-01-19 10:22:06] Kenso Trabing [will never DM first] (Founder & CEO):
+  Yes we will also do big buybacks
+
+[2025-01-19 10:22:30] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will have more room for that when the next shipment arrives— it’s big
+
+[2025-01-19 17:08:34] Kenso Trabing [will never DM first] (Founder & CEO):
+  OTC deals generally happen before the exchange listing
+
+[2025-01-19 17:41:55] Kenso Trabing [will never DM first] (Founder & CEO):
+  Starting tomorrow we will be dropping an AI agent vid every day this week
+
+[2025-01-21 03:14:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  But we will crush them
+
+[2025-01-23 05:33:02] Kenso Trabing [will never DM first] (Founder & CEO):
+  We are also trying to exchange the BTC we mined for ETH, for another buyback, but we’re not fast enough 🤣
+
+[2025-01-24 09:15:41] Asim Jan (AI Lead):
+  Those will be pushed out in the next update, where we will have payments system live and can start generating revenue from there
+
+[2025-01-24 12:03:24] Kenso Trabing [will never DM first] (Founder & CEO):
+  To start the conversation with T1 exchange listings
+
+[2025-01-24 13:33:10] Asim Jan (AI Lead):
+  Yes so we push out an MVP, room for expanding it's tools and optimising the agent performance. We will get docs make for them and the available tools built. There are around 10 tools available so far, but not all enabled yet as we are still playing around with them. We do have the logs of each state, decision process (including what the tools scraped), tools available, just not exposed yet. This is something we will most likely make available. We are planning on onboarding a few open-source agen
+
+[2025-01-24 13:33:10] Asim Jan (AI Lead):
+  Yes so we push out an MVP, room for expanding it's tools and optimising the agent performance. We will get docs make for them and the available tools built. There are around 10 tools available so far, but not all enabled yet as we are still playing around with them. We do have the logs of each state, decision process (including what the tools scraped), tools available, just not exposed yet. This is something we will most likely make available. We are planning on onboarding a few open-source agen
+
+[2025-01-24 20:04:08] Kenso Trabing [will never DM first] (Founder & CEO):
+  And we will probably do it
+
+[2025-01-25 21:38:20] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will have an "exclusive line" there
+
+[2025-01-25 21:38:58] Kenso Trabing [will never DM first] (Founder & CEO):
+  That means we will essentially own the distribution section and the transmission section is nullified, since it'll be a medium tension line
+
+[2025-01-26 12:20:08] Kenso Trabing [will never DM first] (Founder & CEO):
+  We're about to have over 600 miners online
+
+[2025-01-30 01:42:38] Khurram Bin Kamal (COO):
+  It's under self reporting category right now. We will soon get the AI category verified also
+
+
+--- 2025-02 ---
+
+[2025-02-03 10:33:51] Asim Jan (AI Lead):
+  Most likely we will have use for the tokens, we don't like to sell any XMW here
+
+[2025-02-05 01:38:53] Kenso Trabing [will never DM first] (Founder & CEO):
+  In three days, we will have mined an entire bitcoin
+
+[2025-02-07 06:51:21] Kenso Trabing [will never DM first] (Founder & CEO):
+  We plan to draw a much smaller amount, initially; to bootstrap the business
+
+[2025-02-10 04:36:40] Asim Jan (AI Lead):
+  And also good to mention we will be doubling the miners, they are on the way and will be set up as soon as they arrive
+
+[2025-02-19 08:23:09] Asim Jan (AI Lead):
+  We are now using OAuth to sign in/up, no need to store passwords, safer and more user friendly. So far we only have Google and Microsoft set up, but we will also integrate apple and others there soon
+
+[2025-02-28 04:40:51] Asim Jan (AI Lead):
+  We are currently planning to scale the servers. We just got a bunch of good news which we will share soon though!
+
+[2025-02-28 04:45:38] Asim Jan (AI Lead):
+  It's a bit more dynamic, but. We will have something solid soon
+
+
+--- 2025-03 ---
+
+[2025-03-05 10:56:22] Kenso Trabing [will never DM first] (Founder & CEO):
+  However, I think the CEX listing isn’t the big picture with this project
+
+[2025-03-10 09:59:41] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will all see March 19; that is a good bellweather a little over a week away
+
+[2025-03-10 12:16:55] Asim Jan (AI Lead):
+  Both provide similar benefits, Inception is tailored more for startups and getting them support, Connect more for established companies and getting them expidited resources and preferred pricing on hardware and software. Either is great for us, Connect works well as our main benefit is hardware discounts of 30%, and technical support on their enterprise tools. From this alone we will save around $150k per server which is amazing considering how expensive these are. We also get a 4-6 week turnaro
+
+[2025-03-19 07:19:21] Asim Jan (AI Lead):
+  https://docs.morphware.com/api-docs Please have a look at the changes, we will keep improving it
+[Links: https://docs.morphware.com/api-docs]
+
+
+--- 2025-04 ---
+
+[2025-04-02 06:57:57] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be releasing all that info in due time
+
+[2025-04-03 05:10:10] Kenso Trabing [will never DM first] (Founder & CEO):
+  We are going to feature lock soon, but every client is a little different
+
+[2025-04-07 08:50:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  There's a 40% chance of a rate cut before next week, according to Bloomberg
+
+[2025-04-13 19:12:34] Kenso Trabing [will never DM first] (Founder & CEO):
+  Now, does this mean I think Morphware should avoid a CEX listing altogether; or delay a CEX listing into perpetuity? Absolutely not
+
+[2025-04-13 19:13:55] Kenso Trabing [will never DM first] (Founder & CEO):
+  Every single CEX listing that's been brought to my attention gets clapped in two phases
+
+[2025-04-13 19:14:06] Kenso Trabing [will never DM first] (Founder & CEO):
+  First, they get listed and the thing goes straight to zero
+
+[2025-04-13 19:18:34] Kenso Trabing [will never DM first] (Founder & CEO):
+  Anyways, my point is: I'm not going to walk into this woodchipper (listing on a CEX) and fuck everything up without the proper resources
+
+[2025-04-13 19:19:08] Kenso Trabing [will never DM first] (Founder & CEO):
+  In the past, listing on a CEX was a cause for celebration, for crypto projects
+
+[2025-04-13 19:34:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  I think we've all been psyop-ed into thinking CEX listings are key milestones for projects
+
+[2025-04-13 21:50:18] Kenso Trabing [will never DM first] (Founder & CEO):
+  Why are CEXs needed for projects to reach new heights? Every project I see getting listed seems like it’s getting dumped into oblivion
+
+[2025-04-14 09:44:42] Kenso Trabing [will never DM first] (Founder & CEO):
+  They’re delayed until the 26th of April because of the tariff stuff Basically some containers couldn’t land in other places; and a lot of shipping lanes got screwed up However, we will hit our May deadline
+
+[2025-04-14 09:49:24] Kenso Trabing [will never DM first] (Founder & CEO):
+  Actually having lunch with him next week
+
+[2025-04-15 09:40:10] Khurram Bin Kamal (COO):
+  Yes if it's possible we will do it but rest assured the recorded speech will be shared on our socials
+
+[2025-04-22 22:21:10] Kenso Trabing [will never DM first] (Founder & CEO):
+  New scam projects are launching by the hour
+
+[2025-04-22 22:30:38] Kenso Trabing [will never DM first] (Founder & CEO):
+  I started this project with a piece of paper in New York and now we’re mining bitcoin in Paraguay, and we’re partnered with Nvidia
+
+[2025-04-28 16:53:51] Asim Jan (AI Lead):
+  We will re-evaluate the models soon, with the main purpose of providing powerful models for the Agents to run well with
+
+[2025-04-30 22:43:25] Kenso Trabing [will never DM first] (Founder & CEO):
+  Today, we will announce 3 major pieces of news at Token, and then we will be releasing news everyday for the next month
+
+[2025-04-30 22:43:25] Kenso Trabing [will never DM first] (Founder & CEO):
+  Today, we will announce 3 major pieces of news at Token, and then we will be releasing news everyday for the next month
+
+
+--- 2025-05 ---
+
+[2025-05-01 18:10:27] Kenso Trabing [will never DM first] (Founder & CEO):
+  I could have done a better job preparing info info on futures, but we’re going to focus on that now It’s a Curse of Knowledge situation, where we— the team— were intensely negotiating futures deals for months, so all of this became obvious to us; so I apologize to all of you for not being as prepared as we should have been: but we will course correct now to make sure they market understands the breadth of the opportunity
+
+[2025-05-03 18:40:32] Khurram Bin Kamal (COO):
+  Yes we will be having regular buy backs
+
+[2025-05-03 18:43:48] Khurram Bin Kamal (COO):
+  Thanks for your advise we will look into it
+
+[2025-05-03 18:49:22] Khurram Bin Kamal (COO):
+  So eventually after a month or two buy back rate will be back to the original petahash but we will have more miners and those miners hash rate will be added to buyback portion after may be 6 months so eventually those miners will be free
+
+[2025-05-03 18:52:50] Khurram Bin Kamal (COO):
+  We are comparing ourselves with render and akash network and soon we will be among them
+
+[2025-05-09 01:35:40] Kenso Trabing [will never DM first] (Founder & CEO):
+  I haven’t seen a single token listed on a CEX that didn’t get absolutely rekt
+
+[2025-05-09 01:40:56] Kenso Trabing [will never DM first] (Founder & CEO):
+  When we list on a CEX, we will do it on our terms
+
+[2025-05-09 04:00:34] Kenso Trabing [will never DM first] (Founder & CEO):
+  Narrator: They were partnered with Craig Wright
+
+[2025-05-09 04:32:50] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will try a test run with 10 miners just to test our assumptions, though
+
+[2025-05-09 11:06:50] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will tackle them, there
+
+[2025-05-12 09:32:57] Khurram Bin Kamal (COO):
+  Regarding futures hashrate contract it was only done for 25 petahash which is about 33% of our current hashrate and that too only  for 30 days and that too is ending in a few days . We are just testing waters on this front and this is not final and before going forward we will discuss all the details with the community first and then will proceed further with clear clarity regarding futures contract.
+
+[2025-05-12 16:08:25] Kenso Trabing [will never DM first] (Founder & CEO):
+  And we will offset our carbon footprint,  in a completely transparent way, which @Khurrambinkamal can speak more about
+[Links: https://t.me/Khurrambinkamal]
+
+[2025-05-13 14:15:12] Kenso Trabing [will never DM first] (Founder & CEO):
+  More videos coming soon 🫡
+
+[2025-05-22 03:28:43] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will provide some content here, in the near future
+
+[2025-05-22 12:55:59] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will do that from now on
+
+[2025-05-22 14:35:20] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be prepared for it, by then
+
+[2025-05-22 14:47:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  There’s always an increase in activity towards a listing and we’re maintaining a good clip Just gotta keep buidlin
+
+[2025-05-22 17:05:10] Asim Jan (AI Lead):
+  There is a cost to run our AI services, and we have to cover those costs through the revenue generated from our AI clients. Once the costs are all deducted then we will have the profits which we will take 25% off to do buybacks
+
+[2025-05-22 17:09:27] Asim Jan (AI Lead):
+  That's a calculation that we will have to learn as we work with the clients and see their consumption overtime etc
+
+[2025-05-25 07:00:40] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will work on case studies like that
+
+
+--- 2025-06 ---
+
+[2025-06-06 11:25:18] Kenso Trabing [will never DM first] (Founder & CEO):
+  And we will continue to work night and day, like dogs, until we are his top portfolio company
+
+[2025-06-07 16:01:20] Kenso Trabing [will never DM first] (Founder & CEO):
+  Khurram is on a very well deserved leave for Eid, but we will talk about this, afterwards
+
+[2025-06-09 04:38:07] Khurram Bin Kamal (COO):
+  We will attend Singapore token 2049 in October don't worry and we will have a strong presence there.
+
+[2025-06-10 17:17:47] Khurram Bin Kamal (COO):
+  Yes I have read it and will discuss it further with the team but its highly unlikely that we go through with that proposal but any way we will discuss it
+
+[2025-06-11 11:07:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  From my friend, a solar CEO who partnered with Google and Coachella
+
+[2025-06-13 06:15:45] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will explain more later in posts
+
+[2025-06-15 11:57:30] Asim Jan (AI Lead):
+  Not all enterprise, in Paraguay there's a lot of smaller services that clients need automated with AI and those we are targeting to build and scale rapidly. We have some clients that will pay upfront to build a functional requirement (in the works) and then others that will pay monthly as it's live. This is a process we are refining ourselves and will change as we onboard more clients
+
+[2025-06-18 15:32:40] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be buying back from multiple wallets now
+
+[2025-06-27 04:14:18] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will also have a dashboard
+
+[2025-06-27 04:20:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will sell new miners and used miners with full background check on them from very trusted sources
+
+[2025-06-27 04:22:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will have the full unit economics, if this is interesting
+
+[2025-06-27 14:38:09] Kenso Trabing [will never DM first] (Founder & CEO):
+  Development will occur next week between Tuesday and Wednesday Then will be tested and shouldn’t take much more than that
+
+
+--- 2025-07 ---
+
+[2025-07-03 17:28:27] Kenso Trabing [will never DM first] (Founder & CEO):
+  When the time is right, we will strike Hard and fast
+
+[2025-07-06 09:49:57] Khurram Bin Kamal (COO):
+  50 mw is End of next year is our target but we will achieve it sooner than that.
+
+[2025-07-21 16:58:12] Kenso Trabing [will never DM first] (Founder & CEO):
+  Piece of the puzzle about to drop on Twitter Enjoy
+
+[2025-07-22 18:04:31] Kenso Trabing [will never DM first] (Founder & CEO):
+  We're going to let our actions speak for the foreseeable future
+
+[2025-07-30 20:22:18] Kenso Trabing [will never DM first] (Founder & CEO):
+  Cataloging parts of the next week of my professional life, here: https://x.com/mediumtension/status/1950728015991681082?s=46
+[Links: https://x.com/mediumtension/status/1950728015991681082?s=46]
+
+
+--- 2025-08 ---
+
+[2025-08-15 10:17:32] Kenso Trabing [will never DM first] (Founder & CEO):
+  New miners coming soon; possibly online next week
+
+[2025-08-19 19:31:09] Kenso Trabing [will never DM first] (Founder & CEO):
+  Right as we were about to drop some knowledge, market turns to shit
+
+[2025-08-19 19:56:23] Kenso Trabing [will never DM first] (Founder & CEO):
+  And then, we will try to extend our product to a mid-tier category
+
+[2025-08-22 15:35:06] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will buy $XMW until there isn’t any left
+[Links: ]
+
+[2025-08-24 17:25:13] Kenso Trabing [will never DM first] (Founder & CEO):
+  And the large exchange will only have a fixed (obviously) supply of tokens
+
+
+--- 2025-09 ---
+
+[2025-09-02 14:20:05] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will also be publishing video from our AI side
+
+[2025-09-02 14:51:04] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be getting into the nitty gritty of engineering
+
+[2025-09-02 15:03:39] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will also be summarizing our weekly updates on a new podcast called Morphware After Dark
+
+[2025-09-04 11:18:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  So maybe we will mix in a buyback in the next few days
+
+[2025-09-11 14:57:21] Kenso Trabing [will never DM first] (Founder & CEO):
+  No, I believe next week
+
+[2025-09-26 16:32:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  We have actually been discussing removing the taxes, but that will coincide with a CEX listing, which we will be discussing with a major CEX in person at an upcoming conference
+
+[2025-09-26 16:41:17] Kenso Trabing [will never DM first] (Founder & CEO):
+  For about three hours a day, we will be reducing the hashrate of the new miners coming online
+
+
+--- 2025-10 ---
+
+[2025-10-05 04:11:53] Kenso Trabing [will never DM first] (Founder & CEO):
+  Neither We are heading to SF and NY to try to raise more money and then heading back to Dubai for a big exchange meeting
+
+[2025-10-09 09:40:33] Kenso Trabing [will never DM first] (Founder & CEO):
+  Listing on a CEX in Q4 is something we want to do
+
+[2025-10-09 09:44:46] Kenso Trabing [will never DM first] (Founder & CEO):
+  And to obviously have a contract in place like a sales and marketing agreement Every exchange pretty much calls it something differently / has their own listing system
+
+[2025-10-11 14:40:16] Kenso Trabing [will never DM first] (Founder & CEO):
+  One of four things is going on: 1. Either very well-informed exchange operators and market makers thought this was the peak of the shortlived perp DEX meta, and it was time to trigger the auto deleveraging 2. They think retail is tapped and wanted to extract now 3. Same old playbook: trigger liquidations // buy low // sell high // rise and repeat 4. It was a real black swan event and this is a natural result of perp-derived contagion
+
+[2025-10-24 23:07:48] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be going into how they help customers make more money and reduce their costs, in the next episode of Morphware After Dark @Chommpers
+[Links: https://t.me/Chommpers]
+
+
+--- 2025-11 ---
+
+[2025-11-03 09:55:39] Kenso Trabing [will never DM first] (Founder & CEO):
+  About to hop on a call but will be more active here
+
+[2025-11-16 11:06:06] Kenso Trabing [will never DM first] (Founder & CEO):
+  Been a week since my last long post. I am trying to bring more regular updates and interactions with the community since we are absolutely rocking it with Morphware behind the scenes. Today is a big day with the tax coming off. We stated this would happen before the end of the month, because our finance department makes forecasts on the weekly, monthly and quarterly inflow and outflow of cash. After simulating multiple outcomes it was safe for us to take the tax off today the sixteenth. Morphwar
+
+[2025-11-16 11:06:06] Kenso Trabing [will never DM first] (Founder & CEO):
+  Been a week since my last long post. I am trying to bring more regular updates and interactions with the community since we are absolutely rocking it with Morphware behind the scenes. Today is a big day with the tax coming off. We stated this would happen before the end of the month, because our finance department makes forecasts on the weekly, monthly and quarterly inflow and outflow of cash. After simulating multiple outcomes it was safe for us to take the tax off today the sixteenth. Morphwar
+
+
+--- 2025-12 ---
+
+[2025-12-02 14:21:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  Been over a week since I shared another long post here in the channel, but I was packed with meetings that will change the future of Morphware in a very positive way. The announcement from today showed what we have been working on behind the scenes for some time now. Reselling energy is just a first step in dominating the AI infrastructure space. With these reselling deals we will increase our total MW bill, but the cost per MW will decrease the higher the amount of MW that we buy. Today we show
+
+[2025-12-02 14:21:07] Kenso Trabing [will never DM first] (Founder & CEO):
+  Been over a week since I shared another long post here in the channel, but I was packed with meetings that will change the future of Morphware in a very positive way. The announcement from today showed what we have been working on behind the scenes for some time now. Reselling energy is just a first step in dominating the AI infrastructure space. With these reselling deals we will increase our total MW bill, but the cost per MW will decrease the higher the amount of MW that we buy. Today we show
+
+[2025-12-05 16:18:43] Kenso Trabing [will never DM first] (Founder & CEO):
+  It’s just that institutional trading is wholly separate from exchange listing
+
+[2025-12-05 16:19:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  But we will cross that bridge when we get there
+
+[2025-12-05 16:22:54] Kenso Trabing [will never DM first] (Founder & CEO):
+  When we are ready, we will go for multiple T1s simultaneously
+
+[2025-12-05 16:26:26] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will make the 3D files available to the community, so anyone can get them 3D printed at maker spaces
+
+[2025-12-09 06:26:18] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will be a major contributor to the hashrate behind this app
+
+[2025-12-19 15:44:35] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will never abandon the crypto side of the business
+
+
+--- 2026-01 ---
+
+[2026-01-17 17:44:34] Kenso Trabing [will never DM first] (Founder & CEO):
+  Next month
+
+[2026-01-19 16:53:16] Kenso Trabing [will never DM first] (Founder & CEO):
+  Tomorrow will be the first step in the Big Plan and about a week after that, we will take an even bigger step
+
+[2026-01-21 10:28:23] Khurram Bin Kamal (COO):
+  You can stay on eth we will be on eth.
+
+
+--- 2026-02 ---
+
+[2026-02-05 07:06:19] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will eventually subcontract work locally or in Brazil, to build our own racks
+
+[2026-02-05 07:08:17] Kenso Trabing [will never DM first] (Founder & CEO):
+  Then, we will be building almost everything but the miners themselves locally
+
+[2026-02-10 06:39:04] Kenso Trabing [will never DM first] (Founder & CEO):
+  Today we will begin the push
+
+[2026-02-10 17:00:35] Kenso Trabing [will never DM first] (Founder & CEO):
+  We will eventually be designing and building our own hydro units, but buying stock for this and the foreseeable future
+
+[2026-02-17 05:18:19] Kenso Trabing [will never DM first] (Founder & CEO):
+  Speaking of TAO, I really reflected on their success and we’re pursuing a similar model, here I see each parcel DAO as something like a subnet, which we will officially support
+
+[2026-02-17 05:29:13] Kenso Trabing [will never DM first] (Founder & CEO):
+  Parcels 1&2 and medium tension parcels we will eventually gear towards modular AI datacenters
+
+
+--- 2026-03 ---
+
+[2026-03-09 14:32:08] Kenso Trabing [will never DM first] (Founder & CEO):
+  We're here Releasing in a bit
